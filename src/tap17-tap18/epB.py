@@ -421,7 +421,7 @@ CFG = dict(
     intro_bubbles=[(7.6, 8.9, 'Bíp bíp!'), (9, 12.8, 'Xin chào các bạn!'), (13, 16.8, 'Tớ là xe Bíp đây!'),
                    (22, 26.8, 'Hôm nay mình học về thời tiết. Đi cùng tớ nhé!'), (27, 29.3, 'Bíp bíp! Xuất phát!')],
     intro_voice=[(0.3, 'N', 'Bé ơi! Tám người bạn thời tiết đang chờ bé đó!'),
-                 (4.6, 'N', 'Bé học thời tiết!'), (5.9, 'N', 'Cùng xe Bíp: nắng, mưa, gió, mây và cầu vồng!'),
+                 (4.6, 'N', 'Bé học thời tiết!'), (5.9, 'N', 'Nắng, mưa, gió, mây và cầu vồng!'),
                  (7.7, 'B', 'Bíp bíp!'), (9, 'B', 'Xin chào các bạn!'), (13, 'B', 'Tớ là xe Bíp đây!'),
                  (17.2, 'N', 'Hôm nay mình gặp bạn Nắng, bạn Mưa, bạn Gió và nhiều bạn nữa!'),
                  (22, 'B', 'Hôm nay mình học về thời tiết. Đi cùng tớ nhé!'), (27, 'B', 'Bíp bíp! Xuất phát!')],
