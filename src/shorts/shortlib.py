@@ -64,7 +64,7 @@ def shadow(w):
     return _shadow[w]
 
 
-def vscale(v, maxw=980, maxs=1.45):
+def vscale(v, maxw=700, maxs=1.0):
     return min(maxs, maxw / v.L)
 
 
@@ -133,6 +133,108 @@ def build_bg():
             gd.ellipse([fx + 7 * math.cos(aa) - 5, fy + 7 * math.sin(aa) - 5, fx + 7 * math.cos(aa) + 5, fy + 7 * math.sin(aa) + 5], fill=colf)
         gd.ellipse([fx - 4, fy - 4, fx + 4, fy + 4], fill=(255, 200, 40))
     BGV.update(sky=sky, clouds=clouds, hills=hills, trees=trees, road=road, grass=grass)
+    town = art.make_bg()
+    BGV.update(hills1=haze(town['hills'], 0.32, 2.5), trees1=shade3d(haze(town['trees'], 0.08, 0.8)), fg=build_fg())
+
+
+def build_fg():
+    """foreground strip on the grass: bushes, flower beds, lamp posts, benches, small trees"""
+    c = Cv(2600, 330, 2); rnd = random.Random(21)
+    x = 40
+    while x < 2450:
+        k = rnd.randint(0, 4)
+        if k == 0:
+            g = rnd.choice([(60, 150, 70), (80, 170, 75), (50, 135, 80)])
+            for (dx, dy, r) in [(0, 0, 70), (70, -30, 85), (150, 0, 70)]:
+                c.el(x + dx + 70, 250 + dy, r * 1.1, r, g, OL, 4)
+            for j in range(6):
+                c.el(x + 30 + rnd.randint(0, 200), 200 + rnd.randint(0, 80), 10, 10, rnd.choice([(255, 90, 120), (255, 220, 60), (255, 255, 255)]), None)
+            x += 330
+        elif k == 1:
+            c.rr(x + 30, 40, x + 46, 330, 6, (70, 75, 90), OL, 3)
+            c.rr(x + 10, 20, x + 66, 50, 12, (70, 75, 90), OL, 3)
+            c.el(x + 38, 62, 20, 16, (255, 240, 170), OL, 3)
+            x += 200
+        elif k == 2:
+            c.rr(x, 200, x + 220, 225, 6, (190, 120, 70), OL, 4)
+            c.rr(x, 150, x + 220, 175, 6, (190, 120, 70), OL, 4)
+            for xx in (x + 20, x + 190): c.rr(xx, 225, xx + 14, 300, 4, (90, 90, 100), OL, 3)
+            x += 300
+        elif k == 3:
+            c.rr(x + 60, 140, x + 84, 330, 8, (140, 95, 60), OL, 4)
+            g = rnd.choice([(70, 165, 70), (95, 185, 85)])
+            for (dx, dy, r) in [(72, 80, 80), (30, 130, 55), (115, 130, 55)]:
+                c.el(x + dx, dy, r, r, g, OL, 4)
+            x += 230
+        else:
+            c.rr(x, 250, x + 240, 330, 30, (150, 100, 60), OL, 4)
+            for j in range(7):
+                c.el(x + 25 + j * 32, 240 - (j % 2) * 12, 18, 18, rnd.choice([(255, 90, 120), (255, 220, 60), (180, 120, 255), (255, 150, 60)]), OL, 3)
+                c.ln([(x + 25 + j * 32, 258), (x + 25 + j * 32, 280)], (70, 150, 60), 5)
+            x += 320
+    return shade3d(c.img())
+
+
+_person = {}
+def person(k, ph):
+    key = (k % 6, ph)
+    if key not in _person:
+        rnd = random.Random(k)
+        skin = [(255, 214, 170), (240, 190, 140), (255, 225, 190)][k % 3]
+        hair = [(60, 40, 30), (30, 25, 25), (120, 70, 30)][k % 3]
+        shirt = [(240, 80, 90), (70, 160, 240), (90, 190, 90), (255, 190, 50), (190, 110, 220), (255, 140, 60)][k % 6]
+        c = Cv(80, 170, 2)
+        sw = 10 if ph else -10
+        c.ln([(40, 110), (40 + sw, 165)], (60, 70, 110), 12); c.ln([(40, 110), (40 - sw, 165)], (60, 70, 110), 12)
+        c.rr(22, 52, 58, 118, 14, shirt, OL, 3)
+        c.ln([(26, 62), (16 - sw * 0.5, 104)], skin, 9); c.ln([(54, 62), (64 + sw * 0.5, 104)], skin, 9)
+        c.el(40, 32, 20, 22, skin, OL, 3)
+        c.pie(40, 28, 20, 180, 360, hair)
+        if k % 2: c.el(40, 8, 26, 8, shirt, OL, 2)
+        _person[key] = shade3d(c.img())
+    return _person[key]
+
+
+TRAFFIC = ['bus', 'delivery', 'ice', 'garbage', 'dump', 'amb']
+
+
+def life(f, off, t):
+    """background traffic, pedestrians, birds"""
+    for k in range(4):
+        kind = TRAFFIC[k % len(TRAFFIC)] if k % 2 == 0 else TRAFFIC[(k + 3) % len(TRAFFIC)]
+        v = R.VEH[kind]; make3d(v)
+        s = 0.36; w = v.L * s
+        left = k % 2 == 1
+        sp = 170 + 40 * k
+        span = VW + w + 900
+        x = ((k * 760 + t * sp) % span) - w - 300
+        if left: x = VW - x - w
+        x -= (off * 0.75) % 1 * 0
+        if -w < x < VW:
+            v.draw(f, x, ground=1300 + (0 if left else 0), left=left, dist=t * sp * (1 if not left else -1), scale=s)
+    for k in range(5):
+        sp = 45 + 12 * k
+        span = VW + 300
+        x = ((k * 431 - off * 0.5 + t * sp * (1 if k % 2 else -1)) % span) - 120
+        p = person(k, int(t * 4 + k) % 2)
+        f.paste(p, (int(x), 1212 - p.height), p)
+    hb = _cache.get('hab')
+    if hb is None:
+        c = Cv(200, 280, 2)
+        c.el(100, 90, 85, 90, (240, 80, 90), OL, 4)
+        for dx in (-45, 0, 45): c.el(100 + dx * 0.9, 90, 18, 88, (255, 210, 60) if dx == 0 else (255, 255, 255), None)
+        c.el(100, 90, 85, 90, None, OL, 4)
+        c.ln([(40, 140), (78, 225)], OL, 3); c.ln([(160, 140), (122, 225)], OL, 3)
+        c.rr(75, 222, 125, 265, 6, (170, 110, 60), OL, 3)
+        hb = _cache['hab'] = shade3d(c.img())
+    hx = ((t * 18 + 200) % (VW + 300)) - 150
+    f.paste(hb, (int(hx), int(800 + 25 * math.sin(t * 0.6))), hb)
+    d = ImageDraw.Draw(f)
+    for k in range(4):
+        bx = ((k * 300 + t * (60 + 10 * k)) % (VW + 300)) - 150
+        by = 300 + 70 * k + 15 * math.sin(t * 1.5 + k)
+        fl = 14 * math.sin(t * 9 + k)
+        d.line([(bx - 22, by - fl), (bx, by), (bx + 22, by - fl)], fill=(50, 50, 70), width=5)
 
 
 def scroll(frame, strip, off, y):
@@ -142,14 +244,17 @@ def scroll(frame, strip, off, y):
     if x + sw < VW: frame.paste(strip, (x + sw, y), m)
 
 
-def world(off, t):
+def world(off, t, theme=0):
     if 'sky' not in BGV: build_bg()
     f = BGV['sky'].copy()
+    hk, tk = ('hills', 'trees') if theme == 0 else ('hills1', 'trees1')
     scroll(f, BGV['clouds'], off * 0.04 + t * 10, 80)
-    scroll(f, BGV['hills'], off * 0.18, 1180 - BGV['hills'].height)
-    scroll(f, BGV['trees'], off * 0.5, 1210 - BGV['trees'].height)
+    scroll(f, BGV[hk], off * 0.18, 1180 - BGV[hk].height)
+    scroll(f, BGV[tk], off * 0.5, 1210 - BGV[tk].height)
     scroll(f, BGV['road'], off, 1190)
     scroll(f, BGV['grass'], off * 1.1, 1500)
+    life(f, off, t)
+    scroll(f, BGV['fg'], off * 1.25, 1560)
     return f
 
 
@@ -257,9 +362,9 @@ def scene_intro(t):
     lift = 500 * (1 - back_out((t - 3.6) / 0.7)) if t < 4.3 else 0
     hop = -abs(math.sin((t - 4.3) * 5)) * 24 if t > 4.3 else 0
     if t >= 3.6:
-        draw_veh(frame, 'car', VW / 2, t, sc=1.8, dist=t * 200, bob=lift + hop)
+        draw_veh(frame, 'car', VW / 2, t, sc=1.15, dist=t * 200, bob=lift + hop)
     if 6.2 <= t < 8.9:
-        R.draw_bubble(frame, 'Bíp bíp! Đi cùng tớ nhé!', VW / 2, GY - 400, t - 6.2, 2.7)
+        R.draw_bubble(frame, 'Bíp bíp! Đi cùng tớ nhé!', VW / 2, GY - 290, t - 6.2, 2.7)
     if 3.0 <= t < 3.3:
         frame = Image.blend(frame, Image.new('RGB', (VW, VH), (255, 255, 255)), 1 - (t - 3.0) / 0.3)
     return vignette(frame)
@@ -310,12 +415,12 @@ def scene_seg(fi, t):
     key = ('off', fi)
     if key not in _cache: _cache[key] = R.offsets(vf, SEG)
     off = _cache[key]; o = off[min(int(round(t * FPS)), len(off) - 1)]
-    frame = world(o + fi * 3000, t)
+    frame = world(o + fi * 3000, t, fi % 2)
     # Bíp
     if t < 6:
         bx = VW / 2 if t < 3.5 else VW / 2 - 900 * ease_in_out((t - 3.5) / 2.2)
-        draw_veh(frame, 'car', bx, t, sc=1.8, dist=o, bob=math.sin(t * 14) * 2.5)
-        if 0.3 <= t < 3.4: R.draw_bubble(frame, f['l1'], bx, GY - 400, t - 0.3, 3.1)
+        draw_veh(frame, 'car', bx, t, sc=1.15, dist=o, bob=math.sin(t * 14) * 2.5)
+        if 0.3 <= t < 3.4: R.draw_bubble(frame, f['l1'], bx, GY - 290, t - 0.3, 3.1)
     # friend
     v = R.VEH[f['kind']]; s = vscale(v)
     if 3.5 <= t:
@@ -380,10 +485,10 @@ def scene_outro(t):
     else:
         tl = t - 8
         bob = -abs(math.sin(tl * 3)) * 18
-        draw_veh(frame, 'car', VW / 2, t, sc=1.9, bob=bob)
+        draw_veh(frame, 'car', VW / 2, t, sc=1.2, bob=bob)
         caption(frame, 'TẠM BIỆT!', tl, 6, y=330, sz=150, col=(255, 215, 60))
         paste_scaled(frame, fit_text('THEO DÕI ĐỂ XEM TẬP SAU NHÉ!', 70, (255, 255, 255), 1000, 8), VW / 2, 560, back_out((tl - 0.4) / 0.35) if tl > 0.4 else 0.01)
-        if tl < 5.8: R.draw_bubble(frame, 'Hẹn gặp lại bé nhé! Bíp bíp!', VW / 2, GY - 420 + bob, tl, 5.8)
+        if tl < 5.8: R.draw_bubble(frame, 'Hẹn gặp lại bé nhé! Bíp bíp!', VW / 2, GY - 300 + bob, tl, 5.8)
         R.confetti(frame, tl, n=40, seed=3)
     return vignette(frame)
 
