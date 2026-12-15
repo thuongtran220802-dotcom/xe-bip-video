@@ -1,0 +1,20 @@
+import json,subprocess,sys,os
+from multiprocessing import Pool
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import scenes
+OUT=sys.argv[1]
+tm=json.load(open(OUT+'/timing.json'))
+os.makedirs(OUT+'/seg',exist_ok=True)
+def run(x):
+    out=f"{OUT}/seg/{x['id']}.mp4"
+    p=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s","1920x1080","-r","30","-i","-","-c:v","libx264","-preset","veryfast","-crf","24","-pix_fmt","yuv420p",out],stdin=subprocess.PIPE)
+    for i in range(int(round(x['D']*30))):
+        im=scenes.frame(x['id'],i/30,x['D'],x['lt'],x['ld'])
+        if i<8: im=im.point(lambda v,a=(i+2)/10: int(v*a+255*(1-a)))
+        p.stdin.write(im.tobytes())
+    p.stdin.close(); assert p.wait()==0
+    return x['id']
+if __name__=="__main__":
+    with Pool(2) as pl:
+        for r in pl.imap_unordered(run,tm): print(r,flush=True)
+    open(OUT+"/list.txt","w").write("".join(f"file 'seg/{x['id']}.mp4'\n" for x in tm))
