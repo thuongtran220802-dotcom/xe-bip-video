@@ -1,0 +1,6 @@
+w/
+dl/
+*.mp4
+*.txt
+__pycache__/
+*.log
