@@ -12,6 +12,9 @@ Tập đã làm: xem `EPISODES.md`. `sc_giam.py` là mẫu chuẩn về nhịp v
 6. `python3 cover.py <ep>` -> `w/<ep>_cover.png`, mở xem.
 7. `bash go.sh <ep> /duong/dan/ra.mp4` chạy nền bằng nohup (khoảng 6-10 phút), chờ dòng `DONE`.
 
+## Phần giới thiệu đầu video (người dùng nhắc 24/12/2026)
+Đọc NHANH và MƯỢT hơn phần thân: 4 câu đầu gói trong khoảng 12 giây. `tts.py` tự lo bằng `INTRO`, `FAST` và chọn bản thu ít ngắt nhất. Khi viết: mỗi câu mở đầu là một hơi, không quá một dấu phẩy, không mở bằng từ cảm thán rồi ngắt ("Nóng!", "Ơ,", "Khoan đã!"), khoảng nghỉ sau câu 0,1 giây. Trong 4 cảnh đầu, hình phải hiện xong trước 1,7 giây.
+
 ## Quy tắc
 - Tin phải mới, có nguồn, mỗi con số khớp ít nhất 2 nguồn hoặc nguồn chính thức. Cáo buộc thì nói là cáo buộc, ghi cả phản hồi của công ty.
 - Không vẽ logo, nhân vật, giao diện của Roblox hay game khác.

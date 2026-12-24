@@ -34,18 +34,18 @@ def draw(g,n,t,d,T,o):
         g.glow(1340,640,330,['#4fc3ff','#ff7a90','#5fdc8a'][int(t*7)%3],.4);g.tx('Thêm 5 phút nữa thôi!',1340,400,52,'#fff',F1,9)
         teo(g,620,1010,1.55,te,t,mood='shock' if te<.15 else 'n',lk=(.9,-.1),rh=(185,-60+sin(t*8)*10),lh=(-90,40))
     elif n=='para':
-        sun(g,t,'#5a35d8','#7450ee');pad(g,960,560+sin(t*5)*12,1.75,ba,'shock' if t<.6 else 'sly',(sin(t*2)*.8,0),t,la=(-250,-90),ra=(250,-90))
-        k=back((t-.9)/.3) if t>.9 else 0
-        if k:arrow(g,330,430+sin(t*5)*18,1.35*k,False,'#ff4a5a');big(g,'NGƯỜI CHƠI',330,680,74,t-.9,'#fff',11)
-        k=back((t-2.1)/.3) if t>2.1 else 0
-        if k:arrow(g,1590,430-sin(t*5)*18,1.35*k,True,'#3fd07a');big(g,'DOANH THU',1590,680,74,t-2.1,'#fff',11)
+        sun(g,t,'#5a35d8','#7450ee');pad(g,960,560+sin(t*5)*12,1.75,ba,'shock' if t<.4 else 'sly',(sin(t*2)*.8,0),t,la=(-250,-90),ra=(250,-90))
+        k=back((t-.5)/.3) if t>.5 else 0
+        if k:arrow(g,330,430+sin(t*5)*18,1.35*k,False,'#ff4a5a');big(g,'NGƯỜI CHƠI',330,680,74,t-.5,'#fff',11)
+        k=back((t-1.5)/.3) if t>1.5 else 0
+        if k:arrow(g,1590,430-sin(t*5)*18,1.35*k,True,'#3fd07a');big(g,'DOANH THU',1590,680,74,t-1.5,'#fff',11)
     elif n=='boxes':
         sun(g,t,'#2a2f8a','#3a42ae')
         for i in range(3):
-            k=back((t-i*.35)/.35) if t>i*.35 else 0;x=440+i*520;j=sin(t*20+i)*.03*(i==2 and t>2.4)
-            if i==2 and t>2.2:g.glow(x,540,420,'#ffe25a',.75)
-            g.push(x,570,j,k*(1.12 if i==2 and t>2.4 else 1));c=['#ff5a7a','#4fb0ff','#ffb52e'][i];g.shadow(0,170,230,26);g.box(-160,-90,320,250,24,c,8);g.box(-185,-150,370,72,18,li(c,.25),8);g.box(-28,-150,56,310,4,'#ffffff',0);g.tx('?',0,90,210,'#fff',F3,12);g.pop()
-        if t>2.4:big(g,'NHÀ CÓ TRẺ CON',1480,250,74,t-2.4,'#ffd83a',12,rot=.04)
+            k=back((t-i*.35)/.35) if t>i*.35 else 0;x=440+i*520;j=sin(t*20+i)*.03*(i==2 and t>1.7)
+            if i==2 and t>1.5:g.glow(x,540,420,'#ffe25a',.75)
+            g.push(x,570,j,k*(1.12 if i==2 and t>1.7 else 1));c=['#ff5a7a','#4fb0ff','#ffb52e'][i];g.shadow(0,170,230,26);g.box(-160,-90,320,250,24,c,8);g.box(-185,-150,370,72,18,li(c,.25),8);g.box(-28,-150,56,310,4,'#ffffff',0);g.tx('?',0,90,210,'#fff',F3,12);g.pop()
+        if t>1.7:big(g,'NHÀ CÓ TRẺ CON',1480,250,74,t-1.7,'#ffd83a',12,rot=.04)
     elif n in('bar1','bar2'):
         def fn():
             g.lin(0,0,0,640,(0,'#fff6df'),(1,'#ffe2b0'));g.c.paint();g.ln([(80,560),(1010,560)],'#5a3a50',9)
@@ -292,7 +292,7 @@ def draw(g,n,t,d,T,o):
 def sfx(s):
     A,at=s.A,s.at;D_=lambda k:at[k][1]
     [A('hook',.5+k*.12,s.sw(700+k*40,1300+k*40,.08),.16) for k in range(16)];A('hook',.15,s.thud(),.5);A('nephew',.1,s.pop(),.25)
-    A('para',.9,s.down(),.2);A('para',2.1,s.up(),.2);[A('boxes',.05+k*.35,s.pop(),.35) for k in range(3)];A('boxes',2.4,s.ding(1568),.25)
+    A('para',.5,s.down(),.2);A('para',1.5,s.up(),.2);[A('boxes',.05+k*.35,s.pop(),.35) for k in range(3)];A('boxes',1.7,s.ding(1568),.25)
     A('bar1',.1,s.sw(300,900,1.0,1),.14);A('bar2',.95,s.down(),.28);A('bar2',1.9,s.thud(),.5);A('city',.3,s.pop(),.3);A('clock',.2,s.whoosh(1.2,500,2400),.3);A('clock',2.4,s.thud(),.35)
     A('grave',.1,s.down(),.2);A('grave',.7,s.boing(),.3);[A('up',.4+k*.92,s.boing(),.2) for k in range(5)];A('up',2,s.up(),.2)
     for m in('m1','m2','m3'):A(m,.05,s.buzz(.5,60),.2);A(m,.8,s.up(),.25)

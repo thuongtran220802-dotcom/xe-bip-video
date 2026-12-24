@@ -3,10 +3,10 @@ EP={}
 SHOW=[('một trăm năm mươi hai','152'),('một trăm ba mươi tám','138'),('hai trăm ba mươi','230'),('mười bốn','14'),('ba trăm nghìn','300.000'),('một triệu ba','1,3 triệu'),('một trăm tám mươi','180'),
 ('chín phần trăm','9%'),('mười lăm phần trăm','15%'),('mười hai phần trăm','12%'),('mười sáu phần trăm','16%'),('hai mươi bốn phần trăm','24%'),('hai mươi bảy','27'),('bảy mươi lăm','75'),('Tếch-xát','Texas'),('tám mươi','80'),('một trăm','100'),('mười tám','18'),('ba mươi lăm','35'),('I-rắc','Iraq'),('Ca-ta','Qatar')]
 EP['giam']=[
-('nu','Nóng! Roblox hụt mất mười bốn triệu người chơi mỗi ngày, chỉ trong một năm!','hook',.3),
-('teo','Ơ, sao thằng cháu tôi vẫn dán mắt vào máy cả ngày thế kia?','nephew',.3),
-('bam','Khoan đã! Lạ hơn nữa: người chơi ít đi, mà doanh thu lại tăng!','para',.3),
-('nu','Hôm nay, ta mở ba hộp bí ẩn. Hộp cuối cùng, nhà nào có trẻ con cũng nên xem!','boxes',.4),
+('nu','Roblox hụt mất mười bốn triệu người chơi mỗi ngày, chỉ sau một năm!','hook',.1),
+('teo','Thế sao thằng cháu tôi vẫn dán mắt vào máy cả ngày?','nephew',.1),
+('bam','Lạ hơn nữa là người chơi ít đi mà doanh thu lại tăng!','para',.1),
+('nu','Hôm nay ta mở ba hộp bí ẩn, hộp cuối cùng nhà nào có trẻ con cũng nên xem!','boxes',.25),
 ('nu','Xem con số trước. Quý ba năm ngoái, mỗi ngày có một trăm năm mươi hai triệu người vào chơi.','bar1',.2),
 ('nu','Quý ba năm nay, còn một trăm ba mươi tám triệu. Giảm chín phần trăm!','bar2',.3),
 ('teo','Mười bốn triệu người? Bằng cả dân số Thành phố Hồ Chí Minh rồi còn gì!','city',.3),
