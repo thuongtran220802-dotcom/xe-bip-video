@@ -43,8 +43,8 @@ def make_static():
     d.text((68, 127), HEAD, font=fh, fill=(255, 216, 58), anchor='lm')
     q = CFG.get('vq', '')
     if q:
-        fq = font(64)
-        d.text((VW / 2, 245), q, font=fq, fill=(255, 255, 255), anchor='mm', stroke_width=7, stroke_fill=DARK)
+        fq = font(74)
+        d.text((VW / 2, 360), q, font=fq, fill=(255, 255, 255), anchor='mm', stroke_width=7, stroke_fill=DARK)
     return ov
 
 
@@ -55,8 +55,8 @@ def card_spec(box, srcw):
     cw, ch = box[2] - box[0], box[3] - box[1]
     m = Image.new('L', (cw, ch), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, cw - 1, ch - 1], 40, fill=255)
     return dict(box=box, cw=cw, ch=ch, mask=m, srcw=srcw)
-SCENE = card_spec((20, 320, 1060, 1184), 1300)      # 1040x864, crop 1300x1080 from the scene
-COVERC = card_spec((20, 560, 1060, 1145), 1920)     # whole 16:9 cover
+SCENE = card_spec((20, 480, 1060, 1065), 1920)      # whole 16:9 scene, nothing cropped
+COVERC = card_spec((20, 480, 1060, 1065), 1920)     # whole 16:9 cover
 
 
 def words_timing(l):
@@ -107,7 +107,7 @@ def subs(img, T):
             x += w
     if k != 1:
         lay = lay.resize((int(lay.width * k), int(lay.height * k)), Image.BILINEAR)
-    img.alpha_composite(lay, (int(VW / 2 - lay.width / 2), int(1330 - 100 * k)))
+    img.alpha_composite(lay, (int(VW / 2 - lay.width / 2), int(1260 - 100 * k)))
 
 
 def compose(fr, T):
@@ -122,7 +122,7 @@ def compose(fr, T):
     CARD, CW, CH, MASK = cs['box'], cs['cw'], cs['ch'], cs['mask']
     # scene card with punch-in at each new line
     st = max([l['t'] for l in L if l['t'] <= T] or [0])
-    z = 1.0 if cover else 1.0 + 0.06 * (1 - ease((T - st) / 0.28))
+    z = 1.0                        # keep the whole picture
     sw, sh = cs['srcw'] / z, H / z
     cx = W / 2 + CFG.get('vcx', -40)
     x0 = max(0, min(W - sw, cx - sw / 2)); y0 = (H - sh) / 2
@@ -134,8 +134,8 @@ def compose(fr, T):
     ImageDraw.Draw(bg).rounded_rectangle(CARD, 44, outline=(255, 255, 255), width=6)
     if cover:
         d = ImageDraw.Draw(bg)
-        d.text((VW / 2, 330), CFG.get('vq', '') or e.COVER[1], font=font(72), fill=(255, 215, 60), anchor='mm', stroke_width=8, stroke_fill=DARK)
-        d.text((VW / 2, 1300), 'Xem ngay!', font=font(80), fill=(255, 255, 255), anchor='mm', stroke_width=8, stroke_fill=DARK)
+        d.text((VW / 2, 360), CFG.get('vq', '') or e.COVER[1], font=font(72), fill=(255, 215, 60), anchor='mm', stroke_width=8, stroke_fill=DARK)
+        d.text((VW / 2, 1200), 'Xem ngay!', font=font(80), fill=(255, 255, 255), anchor='mm', stroke_width=8, stroke_fill=DARK)
         return bg.convert('RGB')
     bg.alpha_composite(STATIC)
     subs(bg, T)
