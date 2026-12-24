@@ -10,5 +10,5 @@ ffmpeg -v error -y -f concat -safe 0 -i $OUT/list.txt -c copy $OUT/video_noaudio
 FADE=$(python3 -c "print($TOTAL-1.5)"); FULL=$(python3 -c "print($TOTAL+1.5)")
 ffmpeg -v error -y -i $OUT/video_noaudio.mp4 -i $OUT/audio_voice.wav -map 0:v -map 1:a -c:v copy \
   -af "afade=t=out:st=$FADE:d=1.5,apad=whole_dur=$FULL" -c:a aac -b:a 192k -movflags +faststart -t $FULL $OUT/final.mp4
-ffmpeg -v error -y -i $OUT/final.mp4 -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 26 -c:a aac -b:a 128k -movflags +faststart $OUT/final720.mp4
+bash vert.sh $EPN
 echo FINISH_DONE $EPN

@@ -115,7 +115,7 @@ def quiz_voice(f):
 
 CFG = dict(
     friends=FRIENDS, action=action, quiz_icon=quiz_icon, quiz_text=quiz_text, quiz_labels=True, quiz_voice=quiz_voice,
-    hook='CÓ BIẾN RỒI!', teaser='TẬP 33: AI SẼ ĐẾN CỨU BÍP?', title1='XE BÍP NHỎ', title2='TIẾNG KÊU CỦA XE',
+    hook='CÓ BIẾN RỒI!', vq='Ai sẽ đến cứu Bíp?', teaser='TẬP 33: AI SẼ ĐẾN CỨU BÍP?', title1='XE BÍP NHỎ', title2='TIẾNG KÊU CỦA XE',
     subtitle='Ò í e, bim bim, leng keng… bé nói theo nhé!',
     preview_title='HÔM NAY NGHE TIẾNG CÁC BẠN XE!',
     intro_bubbles=[(7.6, 8.9, 'Bíp bíp!'), (9, 12.8, 'Xin chào các bạn!'), (13, 16.8, 'Tớ là xe Bíp màu cam đây!'),

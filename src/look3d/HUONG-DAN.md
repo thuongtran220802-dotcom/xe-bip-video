@@ -36,3 +36,10 @@ fl (lời dặn, ≤ 6 giây), bye, câu đố quiz_voice. Không còn ôn bài 
 Video cho MỌI LỨA TUỔI, không chỉ trẻ nhỏ. CFG['hook'] là chữ to 0–4 giây đầu (vd 'CÓ BIẾN RỒI!', 'XEM ĐẾN CUỐI NHÉ!'),
 teaser là câu hỏi gây tò mò (vd 'TẬP 35: AI SẼ ĐẾN CỨU BÍP?'). Không mở đầu bằng 'BÉ ƠI!'.
 Lời thoại vui kiểu gia đình: chơi chữ, tình huống hài, một "sự thật thú vị" người lớn cũng bất ngờ; câu đố mọi người cùng đoán.
+
+## Khung dọc 9:16 kiểu video luật giao thông (vert.py) — MẶC ĐỊNH TỪ 25/12
+build.sh tự chạy vert.sh: final.mp4 (ngang) -> final_doc.mp4 1080x1920 -> final720.mp4 720x1280 (bản ĐĂNG) + cover_doc.png (ảnh bìa dọc).
+Bố cục: nhãn tên loạt góc trên trái (CFG['vhead'], mặc định "<COVER[0]> • <COVER[2]>"), câu hỏi CFG['vq'] dưới nhãn,
+cảnh hoạt hình ở giữa (cắt 1300px của cảnh ngang, tâm lệch CFG['vcx'], mặc định -40), phụ đề chữ to chạy theo từng chữ ở y≈1330
+(chữ đang đọc tô màu người nói, lấy từ lines.json do voice.py ghi), nền mờ. 1,5 giây cuối là ảnh bìa dọc.
+Đặt nhân vật và chữ quan trọng trong khoảng x 270–1570 của cảnh ngang để không bị cắt.

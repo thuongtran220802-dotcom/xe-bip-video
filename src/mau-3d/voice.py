@@ -118,6 +118,7 @@ def main(bg_wav=EP.CFG['out'] + '/audio.wav', out_wav=EP.CFG['out'] + '/audio_vo
     N = int(TOTAL * SR)
     voice = np.zeros(N, np.float32)
     report = []
+    spoken = []
     for (t, r, s, win) in lines():
         sig = synth(s, r)
         d0 = len(sig) / SR
@@ -125,6 +126,7 @@ def main(bg_wav=EP.CFG['out'] + '/audio.wav', out_wav=EP.CFG['out'] + '/audio_vo
         sig = sig / (np.max(np.abs(sig)) + 1e-6) * 0.9
         i = int(t * SR); j = min(N, i + len(sig))
         voice[i:j] += sig[:j - i]
+        spoken.append(dict(t=t, who=r, text=s, d=len(sig) / SR))
         if d0 > win: report.append((round(t, 1), s, round(d0, 2), round(win, 2)))
     with wave.open(bg_wav) as w:
         bg = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, 2).astype(np.float32) / 32767
@@ -141,6 +143,7 @@ def main(bg_wav=EP.CFG['out'] + '/audio.wav', out_wav=EP.CFG['out'] + '/audio_vo
     pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
     with wave.open(out_wav, 'wb') as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    import json; json.dump(spoken, open(os.path.join(os.path.dirname(out_wav), 'lines.json'), 'w'), ensure_ascii=False)
     print('lines squeezed:', len(report))
     for r_ in report: print(r_)
 
