@@ -2,6 +2,12 @@
 
 Video dọc 1080x1920, 30 hình/giây, khoảng 60-65 giây. three.js vẽ trong Chrome không giao diện, từng khung hình được chụp thành JPEG rồi ghép bằng ffmpeg.
 
+## BẮT BUỘC GIỮ NGUYÊN (người dùng yêu cầu ngày 24/12/2026)
+- **Nhân vật Rồng Nhí**: dùng đúng hàm `host` trong `mau/kit.js`, không sửa hình dáng, màu, mũ rồng, khuôn mặt, tỷ lệ. Ảnh chuẩn: `nhan-vat-chuan.jpg`; so lại với ảnh này khi xem ảnh thử. Rồng Nhí phải có mặt ở đầu và cuối mỗi video. Chỉ được đổi cảnh, đồ vật và nhân vật phụ.
+- **Giọng đọc**: Piper `vi_VN-vais1000-medium`, cao độ 1, `noise_scale=.45`, `noise_w_scale=.5`. Không đổi sang giọng khác.
+- **Tốc độ**: `length_scale` .92 cho mọi câu (chỉ .95 cho vài câu nhấn, như tập Noel); khoảng nghỉ giữa các câu .15-.55 giây như tập Noel. Lời dài quá thì cắt chữ, không đổi tốc độ.
+- Nếu giọng này không tải được thì dừng và báo người dùng, không thay giọng khác rồi đăng.
+
 ## Thư mục
 - `mau/`: phần dùng chung. `kit.js` (khối, ánh sáng, nhân vật `person`, dẫn chuyện Rồng Nhí `host`, trái đất...), `actors.js` (hiệu ứng nổ, mảnh vỡ, võ đài, người đá), `render.py`, `shot.py`, `sheet.py`, `asr.py`, font.
 - `vi-du-noel/`: tập mẫu người dùng ưng nhất. Đọc kỹ `tts.py`, `sets.js`, `main.js`, `audio.py`.
