@@ -15,3 +15,5 @@ _l3.install(_sys.modules[__name__])
 Hiệu ứng: nhân vật, cây, nhà, mây, bánh xe thành khối nổi có ánh sáng và điểm bóng loáng;
 bóng đổ mềm dưới xe; núi xa mờ sương (chiều sâu); quầng nắng; mặt đường đổ dốc sáng tối;
 chữ tiêu đề nổi khối 3D; chỉnh màu ấm + viền tối (vignette). Cần numpy, scipy.
+
+Bộ mẫu đã áp dụng sẵn: src/mau-3d (bản sao src/tap33-tap34 có look3d; chỉ cần viết epA.py/epB.py mới).
