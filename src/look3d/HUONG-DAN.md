@@ -31,3 +31,8 @@ cộng ảnh bìa 1,5 giây ở cuối = 94,5 giây (thumbnailOffset = 93750 ms)
 FRIENDS: 2 bạn chính đứng ĐẦU danh sách (tình huống 1 và 2), các bạn sau chỉ dùng làm đáp án nhiễu trong câu đố (cần ít nhất 2 bạn nữa).
 Lời thoại mỗi tình huống: l0 (Bíp kêu cứu, ≤ 2,7 giây), hero/hero_v (cứu tinh đến), act (người dẫn, ≤ 5,5 giây),
 fl (lời dặn, ≤ 6 giây), bye, câu đố quiz_voice. Không còn ôn bài và bảng đếm 9 bạn.
+
+## Khán giả 3–60 tuổi (từ 25/12)
+Video cho MỌI LỨA TUỔI, không chỉ trẻ nhỏ. CFG['hook'] là chữ to 0–4 giây đầu (vd 'CÓ BIẾN RỒI!', 'XEM ĐẾN CUỐI NHÉ!'),
+teaser là câu hỏi gây tò mò (vd 'TẬP 35: AI SẼ ĐẾN CỨU BÍP?'). Không mở đầu bằng 'BÉ ƠI!'.
+Lời thoại vui kiểu gia đình: chơi chữ, tình huống hài, một "sự thật thú vị" người lớn cũng bất ngờ; câu đố mọi người cùng đoán.

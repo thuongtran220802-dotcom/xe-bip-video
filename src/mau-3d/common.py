@@ -126,7 +126,7 @@ def teaser(t):
                 yy = GROUND - v.Hh * (0.2 + 0.2 * j) if not fr.get('boat') else 770 - 60 * (j + 0.5)
                 d.line([(x - 260 + 40 * j, yy), (x - 40, yy)], fill=(255, 255, 255), width=6)
     if t > 0.15:
-        paste_scaled(frame, text_img('BÉ ƠI!', 190, (255, 215, 60), OL, 18), W / 2, 170,
+        paste_scaled(frame, text_img(CFG.get('hook', 'BÉ ƠI!'), 190, (255, 215, 60), OL, 18), W / 2, 170,
                      back_out((t - 0.15) / 0.35) * (1 + 0.04 * math.sin(t * 9)))
     if t > 1.1:
         paste_scaled(frame, fit_text(CFG['teaser'], 104, (255, 255, 255), 1800, 11), W / 2, 360,

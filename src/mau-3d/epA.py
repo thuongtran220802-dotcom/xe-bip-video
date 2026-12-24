@@ -115,12 +115,12 @@ def quiz_voice(f):
 
 CFG = dict(
     friends=FRIENDS, action=action, quiz_icon=quiz_icon, quiz_text=quiz_text, quiz_labels=True, quiz_voice=quiz_voice,
-    teaser='TẬP 33: BÍP HỌC TIẾNG KÊU CỦA XE!', title1='XE BÍP NHỎ', title2='TIẾNG KÊU CỦA XE',
+    hook='CÓ BIẾN RỒI!', teaser='TẬP 33: AI SẼ ĐẾN CỨU BÍP?', title1='XE BÍP NHỎ', title2='TIẾNG KÊU CỦA XE',
     subtitle='Ò í e, bim bim, leng keng… bé nói theo nhé!',
     preview_title='HÔM NAY NGHE TIẾNG CÁC BẠN XE!',
     intro_bubbles=[(7.6, 8.9, 'Bíp bíp!'), (9, 12.8, 'Xin chào các bạn!'), (13, 16.8, 'Tớ là xe Bíp màu cam đây!'),
                    (22, 26.8, 'Mình đi nghe tiếng tám bạn xe nhé!'), (27, 29.3, 'Bíp bíp! Xuất phát!')],
-    intro_voice=[(0.3, 'N', 'Bé ơi! Có chuyện lớn rồi! Tiếng gì kêu to thế?'),
+    intro_voice=[(0.3, 'N', 'Có biến rồi! Ai sẽ đến cứu Bíp đây?'),
                  (4.6, 'N', 'Xe Bíp nhỏ!'), (6.0, 'N', 'Học tiếng kêu của xe!'),
                  (7.7, 'B', 'Bíp bíp!'), (9, 'B', 'Xin chào các bạn!'), (13, 'B', 'Tớ là xe Bíp màu cam đây!'),
                  (17.2, 'N', 'Mỗi bạn xe có một tiếng kêu riêng! Bé lắng nghe và nói theo nhé!'),
