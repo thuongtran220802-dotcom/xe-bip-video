@@ -160,7 +160,7 @@ add(fx,pop(420),kk('f1',.02),.7);add(fx,bell(84,1.2),kk('f1',.17),.24);add(fx,po
 for d in(.0,.42,.84):t=T(.38);h=sum(saw(f,t,14)*g for f,g in((118,1),(119,1)))*np.sin(np.pi*t/.38)**.7;add(fx,bp(h,250,1100),kk('f2',1.0)+.12+d,.13)
 # ---- voices
 def load(f,hp):
-    v=np.load(f).astype(float);v=resample_poly(v,2,1)[:N];v=np.pad(v,(0,N-len(v)));v=bp(v,hp,None);v=v+.35*bp(v,2500,7000);v/=np.abs(v).max();return np.tanh(v*2.4)/np.tanh(2.4)
+    v=np.load(f).astype(float);v=resample_poly(v,2,1)[:N];v=np.pad(v,(0,N-len(v)));v=bp(v,hp,None);v=v+.35*bp(v,2500,7000);v/=np.abs(v).max()+1e-9;return np.tanh(v*2.4)/np.tanh(2.4)
 v=load('voice.npy',90);kd=load('kid.npy',220);kd=bp(kd,350,4200)*1.15
 en=np.maximum(np.abs(v),np.abs(kd));k=int(.03*SR);en=np.convolve(en,np.ones(k)/k,'same');q=np.clip(en/.08,0,1);a=int(.16*SR);q=np.clip(np.convolve(q,np.ones(a)/a,'same')*1.3,0,1)
 mus=mus[:N];fx=fx[:N];mus=np.tanh(mus*1.15);mus/=np.abs(mus).max();fx=np.tanh(fx*.95);fx/=np.abs(fx).max()
