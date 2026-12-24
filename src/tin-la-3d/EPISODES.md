@@ -1,0 +1,7 @@
+# Các tập đã làm (không lặp lại chủ đề)
+
+| Ngày | Tên | Chủ đề | Kênh |
+|---|---|---|---|
+| 2026-12-24 | 3 tin hot thế giới đêm nay | bản tin 30 giây, 3 tin đêm Noel 2026 | chưa đăng |
+| 2026-12-24 | Rồng Nhí đấu Trùm Đá | đánh nhau vui 60 giây | chưa đăng |
+| 2026-12-24 | Radar dõi theo ông già Noel | radar quân đội theo dõi ông già Noel, cuộc gọi nhầm 1955 | tranthuong4565 |
