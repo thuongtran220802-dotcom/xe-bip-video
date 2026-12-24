@@ -63,10 +63,10 @@ def install(R, C, art):
     rf0 = R.render_frame
     W, H = art.W, art.H
 
-    def big(frame, s, col, tl, y=300, sz=150):
+    def big(frame, s, col, tl, y=300, sz=150, x=None):
         im = C.fit_text(s, sz, col, 1700, 14)
         sc = R.back_out(tl / 0.25) * (1 + 0.06 * math.sin(tl * 18))
-        R.paste_scaled(frame, im, W / 2, y, sc)
+        R.paste_scaled(frame, im, W / 2 if x is None else x, y, sc)
 
     def rf(si, t, cache):
         kind, dur, arg = R.SCENES[si]
@@ -97,7 +97,7 @@ def install(R, C, art):
             tl = t - 31
             z = 1.05 - 0.05 * R.ease_in_out(tl / 2.6) + 0.04 * math.exp(-tl * 5)
             R.confetti(frame, tl * 2, n=70, seed=11 + arg)
-            big(frame, 'HOAN HÔ!', (255, 215, 60), tl, y=260, sz=170)
+            big(frame, 'HOAN HÔ!', (255, 215, 60), tl, y=330, sz=150, x=520)
         if 42 <= t < 46:
             ph = ((t - 42) % 1.34) / 1.34
             z = 1 + 0.035 * math.exp(-ph * 6)
