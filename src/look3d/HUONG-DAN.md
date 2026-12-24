@@ -17,3 +17,10 @@ bóng đổ mềm dưới xe; núi xa mờ sương (chiều sâu); quầng nắn
 chữ tiêu đề nổi khối 3D; chỉnh màu ấm + viền tối (vignette). Cần numpy, scipy.
 
 Bộ mẫu đã áp dụng sẵn: src/mau-3d (bản sao src/tap33-tap34 có look3d; chỉ cần viết epA.py/epB.py mới).
+
+## Kịch tính (drama.py, đã có trong src/mau-3d)
+Mỗi đoạn gặp bạn có 5 nhịp: SỰ CỐ (0–3 giây: viền đỏ nhấp nháy, rung màn hình, chữ cảnh báo f['alarm'], nhạc căng thẳng)
+→ CỨU TINH lao tới (6 giây: phóng to, vệt tốc độ, chữ f['hero'], còi) → HÀNH ĐỘNG (camera tiến dần)
+→ HOAN HÔ (31 giây: pháo giấy, rung, tiếng reo) → ĐẾM NGƯỢC có trống dồn và nhịp tim.
+Khi viết bạn mới, đặt l0/l1 là lời Bíp gặp sự cố (vd 'Ôi không! Có khói bốc lên kìa!', 'Cháy rồi! Ai giúp với?!'),
+alarm (vd 'CHÁY RỒI!'), hero (vd 'XE CỨU HỎA ĐẾN!'), fl là lời sau khi giải quyết xong + bài học an toàn.

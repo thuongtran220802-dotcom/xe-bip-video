@@ -147,6 +147,21 @@ def jingle(t0, g=0.14):
     for k, m in enumerate(mel):
         add(sfx, t0 + k * 0.25, tone(midi(m), 0.4, 'bell', d=0.25), g)
 
+def sting(t0, g=0.22):
+    for k, m in enumerate([50, 53, 56, 59]):          # tense diminished chord, brassy
+        add(sfx, t0 + 0.02 * k, tone(midi(m), 1.3, 'square', d=0.5, a=0.01), g * 0.35)
+    for k in range(3): thud(t0 + 0.18 * k, 0.45)
+
+def cheer(t0, g=0.16):
+    tada(t0, 0.3)
+    hiss(t0, 1.8, g, lp=3000)
+    for k in range(6): pop(t0 + 0.12 * k + 0.1, 0.2)
+
+def drumroll(t0, dur, g=0.12):
+    n = int(dur / 0.06)
+    for k in range(n): add(sfx, t0 + k * 0.06, noise(0.05, d=0.02, lp=900), g * (0.5 + 0.5 * k / n))
+    thud(t0 + dur, 0.5)
+
 for si, (kind, dur, arg) in enumerate(SCENES):
     S = STARTS[si]
     if kind == 'intro':
@@ -162,6 +177,10 @@ for si, (kind, dur, arg) in enumerate(SCENES):
             def __add__(self, x): return float(S0) + (x if x < 18 else x - 6)
         S = _S(S0)
         horn(S + 0.3); pop(S + 3); pop(S + 10); pop(S + 13); whoosh(S + 24, 0.15, 0.6)
+        # --- drama ---
+        sting(S + 0.2); whoosh(S + 5.9, 0.3, 0.7); horn(S + 6.4, 0.3)
+        cheer(S + 37.0)
+        drumroll(S + 47.6, 4.4)
         if k == 'fire': hiss(S + 27, 8.5, 0.10); siren(S + 26, 10)
         if k == 'bus':
             for i in range(4): pop(S + 27 + 1.5 * i, 0.3)

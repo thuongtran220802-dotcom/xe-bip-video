@@ -43,6 +43,8 @@ FRIENDS = [
       'Bíp bíp! Ồ, công trường xây nhà!', 'Ai đang kêu ầm ầm thế kia?',
       'Công trường nguy hiểm lắm, bé đứng thật xa nhé!', 'Ầm ầm! Hẹn gặp lại!', 'ĐỨNG XA RA NHÉ!'),
 ]
+FRIENDS[0].update(l0='Ôi không! Có khói bốc lên kìa!', l1='Cháy rồi! Ai giúp với?!', alarm='CHÁY RỒI!', hero='XE CỨU HỎA ĐẾN!',
+                  fl='Lửa tắt rồi! Thấy cháy, bé gọi người lớn ngay nhé!')
 FBY = {f['kind']: f for f in FRIENDS}
 
 
@@ -116,7 +118,7 @@ CFG = dict(
     preview_title='HÔM NAY NGHE TIẾNG CÁC BẠN XE!',
     intro_bubbles=[(7.6, 8.9, 'Bíp bíp!'), (9, 12.8, 'Xin chào các bạn!'), (13, 16.8, 'Tớ là xe Bíp màu cam đây!'),
                    (22, 26.8, 'Mình đi nghe tiếng tám bạn xe nhé!'), (27, 29.3, 'Bíp bíp! Xuất phát!')],
-    intro_voice=[(0.3, 'N', 'Bé ơi! Các bạn xe kêu những tiếng gì nhỉ?'),
+    intro_voice=[(0.3, 'N', 'Bé ơi! Có chuyện lớn rồi! Tiếng gì kêu to thế?'),
                  (4.6, 'N', 'Xe Bíp nhỏ!'), (6.0, 'N', 'Học tiếng kêu của xe!'),
                  (7.7, 'B', 'Bíp bíp!'), (9, 'B', 'Xin chào các bạn!'), (13, 'B', 'Tớ là xe Bíp màu cam đây!'),
                  (17.2, 'N', 'Mỗi bạn xe có một tiếng kêu riêng! Bé lắng nghe và nói theo nhé!'),

@@ -308,7 +308,10 @@ def install(cfg):
         if k == 'final': return final(t, cache)
         return _old_rf(si, t, cache)
     import look3d
-    R.render_frame = lambda si, t, cache: look3d.grade(rf(si, t, cache))
+    R.render_frame = rf
+    import drama
+    rfd = drama.install(R, sys.modules[__name__], art)
+    R.render_frame = lambda si, t, cache: look3d.grade(rfd(si, t, cache))
 
 
 def make_cover(out, title, subtitle, badge, kinds, bg_world=False):
