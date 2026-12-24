@@ -24,3 +24,10 @@ Mỗi đoạn gặp bạn có 5 nhịp: SỰ CỐ (0–3 giây: viền đỏ nh�
 → HOAN HÔ (31 giây: pháo giấy, rung, tiếng reo) → ĐẾM NGƯỢC có trống dồn và nhịp tim.
 Khi viết bạn mới, đặt l0/l1 là lời Bíp gặp sự cố (vd 'Ôi không! Có khói bốc lên kìa!', 'Cháy rồi! Ai giúp với?!'),
 alarm (vd 'CHÁY RỒI!'), hero (vd 'XE CỨU HỎA ĐẾN!'), fl là lời sau khi giải quyết xong + bài học an toàn.
+
+## Video ngắn ~1 phút 30 (short.py) — ĐỊNH DẠNG MẶC ĐỊNH TỪ 25/12
+Đặt `short=True` trong CFG của epA/epB. Video = mở đầu 9 giây + 2 tình huống x 34 giây + tạm biệt 16 giây = 93 giây,
+cộng ảnh bìa 1,5 giây ở cuối = 94,5 giây (thumbnailOffset = 93750 ms).
+FRIENDS: 2 bạn chính đứng ĐẦU danh sách (tình huống 1 và 2), các bạn sau chỉ dùng làm đáp án nhiễu trong câu đố (cần ít nhất 2 bạn nữa).
+Lời thoại mỗi tình huống: l0 (Bíp kêu cứu, ≤ 2,7 giây), hero/hero_v (cứu tinh đến), act (người dẫn, ≤ 5,5 giây),
+fl (lời dặn, ≤ 6 giây), bye, câu đố quiz_voice. Không còn ôn bài và bảng đếm 9 bạn.

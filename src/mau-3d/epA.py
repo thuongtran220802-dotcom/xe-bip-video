@@ -45,6 +45,8 @@ FRIENDS = [
 ]
 FRIENDS[0].update(l0='Ôi không! Có khói bốc lên kìa!', l1='Cháy rồi! Ai giúp với?!', alarm='CHÁY RỒI!', hero='XE CỨU HỎA ĐẾN!',
                   fl='Lửa tắt rồi! Thấy cháy, bé gọi người lớn ngay nhé!')
+FRIENDS[1].update(l0='Ôi không! Có bạn nhỏ bị ngã xe đạp!', alarm='CÓ BẠN BỊ NGÃ!', hero='XE CỨU THƯƠNG ĐẾN!',
+                  fl='Bạn ấy được chăm sóc rồi! Đi xe đạp, bé nhớ đội mũ bảo hiểm nhé!')
 FBY = {f['kind']: f for f in FRIENDS}
 
 
@@ -127,7 +129,7 @@ CFG = dict(
     parade_title='CÁC BẠN XE CÙNG KÊU NÀO!', parade_voice='Các bạn xe cùng diễu hành và kêu thật to nào!',
     parade_line=lambda f: cap(f['short']) + ': ' + f['snd'].lower() + '!',
     grid_title='TẤT CẢ CÁC BẠN XE!', grid_voice='Tất cả các bạn xe đây rồi! Mình cùng đếm nhé!', grid_label='tag',
-    out='/home/claude/work/A',
+    out='/home/claude/work/A', short=True,
 )
 C.install(CFG)
 PITCH = {f['kind']: f['pitch'] for f in FRIENDS}

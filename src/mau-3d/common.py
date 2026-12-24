@@ -186,7 +186,7 @@ BIPF = dict(kind='car', name='XE BÍP', tag='BÍP BÍP!', rgb=ORANGE)
 
 def final(t, cache):
     frame = R.world(9000 + t * 60, t)
-    allv = [BIPF] + CFG['friends']
+    allv = [BIPF] + CFG.get('parade', CFG['friends'])
     if t < 42:
         if t < 3.5:
             R.caption(frame, CFG['parade_title'], t, 3.5, y=80, sz=90, col=(255, 215, 60))
@@ -308,6 +308,9 @@ def install(cfg):
         if k == 'final': return final(t, cache)
         return _old_rf(si, t, cache)
     import look3d
+    if cfg.get('short'):
+        import short
+        short.install(R, sys.modules[__name__])
     R.render_frame = rf
     import drama
     rfd = drama.install(R, sys.modules[__name__], art)

@@ -76,6 +76,7 @@ def install(R, C, art):
             return frame
         if kind != 'seg': return frame
         f = R.FRIENDS[arg]
+        if hasattr(R, 'SEG_N2O'): t = R.SEG_N2O(t)
         al = f.get('alarm') or ALARMS[arg % len(ALARMS)]
         he = f.get('hero') or HEROES[arg % len(HEROES)]
         z = 1.0

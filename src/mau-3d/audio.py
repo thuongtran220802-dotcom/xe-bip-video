@@ -3,7 +3,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SR = 44100
 import importlib
 EP = importlib.import_module(os.environ['EP'])
-from render import SCENES, STARTS, TOTAL, FRIENDS
+import render as R_
+SCENES, STARTS, TOTAL, FRIENDS = R_.SCENES, R_.STARTS, R_.TOTAL, R_.FRIENDS
 
 N = int((TOTAL + 1) * SR)
 music = np.zeros(N, np.float32)
@@ -164,6 +165,14 @@ def drumroll(t0, dur, g=0.12):
 
 for si, (kind, dur, arg) in enumerate(SCENES):
     S = STARTS[si]
+    if hasattr(R_, 'SEG_O2N'):
+        class _M(float):
+            def __add__(self, x, _S0=float(S), _k=kind, _d=dur):
+                if _k == 'intro': return _S0 + x if x < _d else 1e9
+                if _k == 'final':
+                    n = R_.FIN_O2N(x); return _S0 + n if n is not None else 1e9
+                return _S0 + x
+        S = _M(S)
     if kind == 'intro':
         for k in range(8): whoosh(S + 0.3 + 0.45 * k + 0.25, 0.18, 0.5)
         siren(S + 1.2, 2.5, 0.05); pop(S + 0.15, 0.35); pop(S + 1.1, 0.3)
@@ -174,7 +183,11 @@ for si, (kind, dur, arg) in enumerate(SCENES):
         f = FRIENDS[arg]; k = f['kind']
         S0 = S
         class _S(float):
-            def __add__(self, x): return float(S0) + (x if x < 18 else x - 6)
+            def __add__(self, x):
+                loc = x if x < 18 else x - 6
+                if hasattr(R_, 'SEG_O2N'):
+                    n = R_.SEG_O2N(loc); return float(S0) + n if n is not None else 1e9
+                return float(S0) + loc
         S = _S(S0)
         horn(S + 0.3); pop(S + 3); pop(S + 10); pop(S + 13); whoosh(S + 24, 0.15, 0.6)
         # --- drama ---

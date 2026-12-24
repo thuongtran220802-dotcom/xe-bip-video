@@ -5,7 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import importlib
 EP = importlib.import_module(os.environ['EP'])
 import common as C
-from render import SCENES, STARTS, TOTAL, FRIENDS
+import render as R_
+SCENES, STARTS, TOTAL, FRIENDS = R_.SCENES, R_.STARTS, R_.TOTAL, R_.FRIENDS
 from piper import PiperVoice
 from piper.config import SynthesisConfig
 
@@ -69,7 +70,7 @@ def lines_old():
     L.sort()
     out = []
     for i, (t, r, s) in enumerate(L):
-        nxt = L[i + 1][0] if i + 1 < len(L) else TOTAL - 2.5
+        nxt = L[i + 1][0] if i + 1 < len(L) else TOTAL - 0.3
         out.append((t, r, s, nxt - t - 0.15))
     return out
 
@@ -78,7 +79,7 @@ def lines():
     L = C.voice_lines()
     out = []
     for i, (t, r, s) in enumerate(L):
-        nxt = L[i + 1][0] if i + 1 < len(L) else TOTAL - 2.5
+        nxt = L[i + 1][0] if i + 1 < len(L) else TOTAL - 0.3
         out.append((t, r, s, nxt - t - 0.15))
     return out
 
