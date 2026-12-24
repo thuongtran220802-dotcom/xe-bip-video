@@ -14,3 +14,9 @@ Tập đã làm: 01 `den` (vượt đèn đỏ), 02 `bia` (nồng độ cồn). 
 4. `python3 tts.py <ep>` (in ra câu máy nghe khác lời viết; câu nào sai rõ thì sửa lời).
 5. `python3 main.py <ep> sheet .5` và `.85` -> ảnh `w/<ep>_0.jpg`, `_1.jpg`...; `python3 fr.py <ep> hook:.6 canh:.9` xem khung to. Sửa chữ bị che, tay che mắt, chữ tràn. Phụ đề ở y khoảng 1460-1560, đừng để chữ quan trọng dưới 1400.
 6. `bash go.sh <ep> "/mnt/user-data/outputs/luat-NN-ten.mp4"` (khoảng 5-9 phút; chạy nền với setsid nohup rồi chờ dòng DONE).
+
+## Giọng đọc phải mượt (người dùng nhắc kỹ)
+- Không dùng atempo/rubberband để tua nhanh hay đổi cao độ: làm nhòe phụ âm. `tts.py` đã tạo giọng nhanh ngay từ đầu.
+- Viết câu ngắn, tự nhiên, dấu phẩy đúng chỗ ngắt hơi. Câu nào `tts.py` in ra mà máy nghe sai từ quan trọng (số, mức phạt, tên lỗi) thì đổi cách viết rồi chạy lại.
+- Chỉ muốn thu lại giọng, giữ nguyên hình: `python3 revoice.py <ep>`, `python3 snd.py <ep>`, rồi ghép tiếng với `-c:v copy`.
+- Trước khi đăng, cho máy nghe lại vài đoạn của file mp4 cuối cùng để chắc lời vẫn rõ khi có nhạc và tiếng động.
