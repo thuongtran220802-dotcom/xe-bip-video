@@ -3,3 +3,5 @@
 |---|---|---|---|
 | 01 | den | Vượt đèn đỏ, đèn vàng, trừ điểm bằng lái | 24/12/2026 22:00 |
 | 02 | bia | Nồng độ cồn, không chịu thổi máy, sáng hôm sau còn cồn | 25/12/2026 10:00 |
+| 03 | dt | Cầm điện thoại khi lái xe (phiên tòa đồ vật, điện thoại kiện ông chủ) | 25/12/2026 22:00 |
+| 04 | nguoc | Đi ngược chiều (bình luận viên Mi-crô và bác Biển Cấm) | 26/12/2026 10:00 |
