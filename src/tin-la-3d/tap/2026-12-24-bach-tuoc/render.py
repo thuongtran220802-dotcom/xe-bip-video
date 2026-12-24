@@ -1,7 +1,7 @@
 import sys,base64,subprocess,os,time
 from playwright.sync_api import sync_playwright
 from shot import page
-SEG=[(0,47),(47,111),(111,187),(187,300)]
+SEG=[(0, 49), (49, 82), (82, 111), (111, 186), (186, 225), (225, 267), (267, 335), (335, 420)]
 with sync_playwright() as p:
     for i in map(int,sys.argv[1:]):
         b,g=page(p);a,z=SEG[i];t0=time.time()

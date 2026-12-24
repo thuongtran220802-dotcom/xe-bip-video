@@ -1,7 +1,8 @@
 import numpy as np, wave, json
 from scipy.signal import butter,sosfilt,resample_poly
 J=json.load(open('t.json'));K=J['S'];END=J['END'];SR=44100;N=int(END*SR);rg=np.random.default_rng(11);B=.5
-SH=[0,K['h2'][0]-.09,K['h3'][0]-.11,K['f2'][0]-.11,END]
+kk=lambda k,f=0:K[k][0]+(K[k][1]-K[k][0])*f
+SH=[0,kk('h1',.6),K['h2'][0]-.09,kk('h2',.55),K['h3'][0]-.11,kk('h3',.72),K['f2'][0]-.11,kk('f2',.5)-.05,K['z1'][0]-.11,END]
 kk=lambda k,f=0:K[k][0]+(K[k][1]-K[k][0])*f
 T=lambda d:np.arange(int(d*SR))/SR
 mid=lambda m:440*2**((m-69)/12)
@@ -55,20 +56,22 @@ def boom(d=1.0,f0=150,f1=36):t=T(d);return np.tanh(2*np.sin(2*np.pi*(f1*t+(f0-f1
 
 B=.46
 groove(0,END-.3,['Am','F','C','G'],1,1,.85,0,B);add(mus,crash,0,.35);add(mus,brass([45,52,57,60,64],1.2),0,.2)
-for p,m in enumerate([69,72,76,72,69,72,77,76,72,76,79,76,74,71,67,71,69,72,76,81,77,76,72,69]):
+for p,m in enumerate(2*[69,72,76,72,69,72,77,76,72,76,79,76,74,71,67,71,69,72,76,81,77,76,72,69]):
     if p*B<END-.4:add(mus,pizz(m,.4),p*B,.3,-.2);add(mus,bell(m+12,.6),p*B+B/2,.09,.3)
-for i in range(3):add(fx,pop(420+i*130),kk('h1',.35)+i*.13,.9)
-for q in SH[1:-1]:add(fx,whoosh(.36,500,6000,.5),q-.18,.6)
-t0=kk('h2',.5);add(fx,boom(.7),t0,.8);add(fx,bell(88,1.4),t0+.03,.3);add(fx,bell(95,1.4),t0+.12,.22)
+for i in range(3):add(fx,pop(420+i*130),kk('h1',.05)+i*.13,.9)
+for i,q in enumerate(SH[1:-1]):add(fx,whoosh(.4,[700,400,250,500,900,400,600,450][i%8],[7000,5000,2200,6000,8000,5000,4000,6500][i%8],.5),q-.2,.75,[0,.6,0,-.4,0,-.6,0,.4][i%8])
+t0=SH[3];add(fx,boom(.7),t0,.8);add(fx,bell(88,1.4),t0+.03,.3);add(fx,bell(95,1.4),t0+.12,.22)
 for i in range(int((kk('h3',.74)-.1)/.33)):
     add(fx,kick,i*.33+.05,.16)
 add(fx,whoosh(.7,300,3500,.5),kk('h3',.34),.7)
-t2=kk('h3',.74);add(fx,boom(1.),t2,1.1);t=T(.55);add(fx,np.sin(2*np.pi*np.cumsum(520*np.exp(-t*2.6)+60)/SR)*np.minimum(1,(.55-t)*8),t2,.5)
+t2=SH[5];add(fx,boom(1.),t2,1.1);t=T(.55);add(fx,np.sin(2*np.pi*np.cumsum(520*np.exp(-t*2.6)+60)/SR)*np.minimum(1,(.55-t)*8),t2,.5)
 for i in range(5):add(fx,pop(330+(i%2)*70),K['f2'][0]+.1+i*.2,.45)
 add(fx,bell(84,1),kk('f2',.5),.3);add(fx,bell(91,1.2),kk('f2',.5)+.1,.26)
 r=np.random.default_rng(3)
 for i in range(26):
     d=.07;t=T(d);add(fx,np.sin(2*np.pi*np.cumsum(500+r.random()*700+t*6000)/SR)*np.sin(np.pi*t/d),r.random()*(END-.5),.09,r.random()*1.6-.8)
+add(mus,crash,SH[-2],.4)
+for f,m in((.3,84),(.56,88),(.8,91)):add(fx,pop(520+(m-84)*40),kk('z2',f),1.);add(fx,bell(m,1.2),kk('z2',f)+.03,.32)
 # ---- voices
 def load(f,hp):
     v=np.load(f).astype(float);v=resample_poly(v,2,1)[:N];v=np.pad(v,(0,N-len(v)));v=bp(v,hp,None);v=v+.35*bp(v,2500,7000);v/=np.abs(v).max()+1e-9;return np.tanh(v*2.4)/np.tanh(2.4)

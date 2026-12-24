@@ -8,6 +8,16 @@ Video dọc 1080x1920, 30 hình/giây, khoảng 60-65 giây. three.js vẽ trong
 - **Tốc độ**: `length_scale` .92 cho mọi câu (chỉ .95 cho vài câu nhấn, như tập Noel); khoảng nghỉ giữa các câu .15-.55 giây như tập Noel. Lời dài quá thì cắt chữ, không đổi tốc độ.
 - Nếu giọng này không tải được thì dừng và báo người dùng, không thay giọng khác rồi đăng.
 
+## BẮT BUỘC: chuyển cảnh sinh động (người dùng yêu cầu ngày 24/12/2026)
+- Dùng `mau/trans.js`: khai báo `TR=[[mốc, kiểu, hướng, màu]]` trong `sets.js`, gọi `warp(x,T,TR)` sau khi vẽ hình 3D và `cover(x,T,TR)` sau chữ lớn, trước phụ đề. Kiểu: `whip`, `drop`, `zoom`, `spin`, `shake`, `blocks`, `ink`, `iris`, `bars`.
+- Cứ 1-3 giây đổi cảnh hoặc đổi góc máy (toàn, cận, góc thấp, đi ngang), mỗi video ít nhất 3 bối cảnh khác màu. Hai lần chuyển liền nhau không dùng cùng kiểu, mỗi video ít nhất 5 kiểu. Mỗi lần chuyển có tiếng vút.
+- Màn phủ kín không quá 0,2 giây; không lóe sáng liên tiếp. Không đặt chuyển cảnh trúng khung ảnh bìa.
+- Mẫu đầy đủ, mới nhất: `tap/2026-12-24-bach-tuoc/`. Ưu tiên bắt đầu từ tập này (chép kèm `mau/*`).
+
+## BẮT BUỘC: đoạn kết cảm ơn (người dùng yêu cầu ngày 24/12/2026)
+- Mọi video kết bằng cảnh `outroScene` và chữ `outroText` trong `mau/outro.js`, kèm hai dòng đọc `z1` "Cảm ơn mọi người đã xem!" và `z2` "Cho kênh xin một đăng ký, một lượt thích, và chia sẻ nha!". Ba nút hiện đúng lúc đọc tới. Có thể cho nhân vật chính của tập đứng cạnh Rồng Nhí (tham số `guest`).
+- Đoạn kết dài khoảng 5 giây, tính trong tổng thời lượng video.
+
 ## Thư mục
 - `mau/`: phần dùng chung. `kit.js` (khối, ánh sáng, nhân vật `person`, dẫn chuyện Rồng Nhí `host`, trái đất...), `actors.js` (hiệu ứng nổ, mảnh vỡ, võ đài, người đá), `render.py`, `shot.py`, `sheet.py`, `asr.py`, font.
 - `vi-du-noel/`: tập mẫu người dùng ưng nhất. Đọc kỹ `tts.py`, `sets.js`, `main.js`, `audio.py`.

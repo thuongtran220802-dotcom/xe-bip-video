@@ -1,0 +1,17 @@
+// Đoạn kết dùng chung cho mọi video: Rồng Nhí cảm ơn, xin đăng ký, thích, chia sẻ. Cần hai dòng 'z1','z2' trong tts.py.
+import {THREE,clamp,lerp,seg,eo,back,rng,B,Grp,Vox,sky,lights,host} from './kit.js';
+export function outroScene(amp,guest){const s=new THREE.Scene();sky(s,[[-1,'#ff8a3a'],[0,'#ffb52e'],[.5,'#ff7a4a'],[1,'#e0457a']]);lights(s,{sky:0xfff2d8,gnd:0xff9a5a,hi:1.6,sun:0xffffff,si:2.5,pos:[6,16,14],ext:11});
+ const ry=Grp(s,0,3.5,-16);for(let i=0;i<14;i++){const sh=new THREE.Shape();sh.moveTo(0,0);sh.lineTo(-5,46);sh.lineTo(5,46);const m=new THREE.Mesh(new THREE.ShapeGeometry(sh),new THREE.MeshBasicMaterial({color:0xffe89a,transparent:true,opacity:.34,depthWrite:false,fog:false,side:THREE.DoubleSide}));m.rotation.z=i/14*Math.PI*2;ry.add(m);}
+ const f=[];for(let x=-9;x<=9;x++)for(let z=-7;z<=8;z++)f.push([x,-.5,z,(x+z)&1?0xffd23f:0xffc02e]);Vox(s,f,1.02,{rad:.08});B(s,6.4,.5,4.6,0x19b8a4,0,.2,1.2,{rad:.14});B(s,5.6,.5,3.8,0xffffff,0,.55,1.2,{rad:.14});
+ const r=rng(5),cf=[];for(let i=0;i<70;i++){const m=B(s,.24,.34,.06,[0xff4d6a,0x3ddc84,0x4da3ff,0xffffff,0x9a5cff][i%5],0,0,0,{rad:.02,cast:false});cf.push([m,(r()-.5)*15,r()*18,-6+r()*8,2.6+r()*2.6,r()*6]);}
+ const h=host(s);h.position.set(guest?-1.35:0,.8,1.6);const g=guest?.(s);const c=new THREE.PerspectiveCamera(50,9/16,.1,900);
+ return{s,c,up(u,T,d){ry.rotation.z=T*.35;cf.forEach(([m,x,y,z,v,p])=>{m.position.set(x+Math.sin(T*2+p)*.5,((y-T*v)%18+18)%18-.5,z);m.rotation.set(T*4+p,T*3+p,p);});
+  const b=seg(u,.15,.5)*(1-seg(u,1.0,1.3));h.body.rotation.x=b*.42;h.position.y=.8+Math.abs(Math.sin(T*8))*.28*seg(u,1.3,1.5);h.tail.rotation.y=Math.sin(T*7)*.35;h.head.rotation.z=Math.sin(T*3)*.06;const w=seg(u,1.2,1.45),a=Math.sin(T*11)*.22;h.armL.rotation.set(-.7*b,0,lerp(-.3,-2.35+a,w));h.armR.rotation.set(-.7*b,0,lerp(.3,2.35-a,w));h.face('joy',amp(T));h.rotation.y=guest?.12:0;g?.(u,T);
+  const k=eo(clamp(u/d));c.position.set(lerp(-1.2,.2,k),lerp(5.6,5.0,k),lerp(16.4,14.6,k));c.up.set(0,1,0);c.lookAt(0,lerp(5.2,4.9,k),0);}};}
+// Chữ và 3 nút. t1,t2,t3: lúc đọc tới 'đăng ký', 'thích', 'chia sẻ'
+export function outroText(x,u,T,t1,t2,t3,block){block('CẢM ƠN MỌI NGƯỜI',540,280,100,'#fff','#b9b4ea',{pop:seg(u,.08,.36),rot:-.03,max:960});block('ĐÃ XEM VIDEO!',540,412,112,'#ffe14a','#ff7a1a',{pop:seg(u,.2,.5),rot:-.03,max:960});
+ [[t1,220,'#ff3355','#a8102e','ĐĂNG KÝ'],[t2,540,'#ff5fa8','#b02a6a','THÍCH'],[t3,860,'#19b5f0','#0a6aa8','CHIA SẺ']].forEach(([t,cx,c,sd,n],i)=>{const p=back(seg(T,t-.05,t+.25),2.4);if(p<=0)return;const j=1+.06*Math.max(0,Math.sin(T*9+i))*seg(T,t+.3,t+.5);x.save();x.translate(cx,620);x.scale(p*j,p*j);x.rotate((1-p)*.6);const S=92;x.fillStyle='#1a0f3a';x.beginPath();x.roundRect(-S-11,-S-11,2*S+22,2*S+40,50);x.fill();x.fillStyle=sd;x.beginPath();x.roundRect(-S,-S,2*S,2*S+17,42);x.fill();x.fillStyle=c;x.beginPath();x.roundRect(-S,-S,2*S,2*S,42);x.fill();x.fillStyle='#fff';
+  if(i===0){x.beginPath();x.roundRect(-15,-54,30,108,9);x.roundRect(-54,-15,108,30,9);x.fill();}
+  else if(i===1){const q=17;['.XX.XX.','XXXXXXX','XXXXXXX','.XXXXX.','..XXX..','...X...'].forEach((r,b)=>[...r].forEach((k,a)=>{if(k==='X')x.fillRect((a-3.5)*q-.5,(b-2.9)*q,q+1,q+1);}));}
+  else{x.beginPath();x.moveTo(60,-6);x.lineTo(4,-58);x.lineTo(4,-28);x.quadraticCurveTo(-58,-22,-60,48);x.quadraticCurveTo(-36,14,4,16);x.lineTo(4,46);x.closePath();x.lineJoin='round';x.lineWidth=10;x.strokeStyle='#fff';x.stroke();x.fill();}
+  x.restore();block(n,cx,790,54,'#fff','#b9b4ea',{pop:seg(T,t+.05,t+.3),max:300});});}

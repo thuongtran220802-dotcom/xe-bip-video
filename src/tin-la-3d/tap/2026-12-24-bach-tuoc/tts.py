@@ -9,6 +9,8 @@ L=[
 ('h2','Bạch tuộc đó! Máu nó còn màu xanh!',.18,.92,1,'Bạch|1 tuộc|1 đó!|1.7 Máu|1 nó|1 còn|1 màu|1 xanh!|1',[3]),
 ('h3','Lạ nhất nè! Hễ bơi, là một trái tim ngừng đập!',.22,.92,1,'Lạ|1 nhất|1 nè!|1.8 Hễ|1 bơi,|1.5 là|1 một|1 trái|1 tim|1 ngừng|1 đập!|1',[3,5]),
 ('f2','Nên nó khoái bò hơn bơi! Bạn thì sao? Bình luận nhé!',.22,.92,1,'Nên|1 nó|1 khoái|1 bò|1 hơn|1 bơi!|1.8 Bạn|1 thì|1 sao?|1.7 Bình|1 luận|1 nhé!|1',[6,9]),
+('z1','Cảm ơn mọi người đã xem!',.24,.92,1,'Cảm|1 ơn|1 mọi|1 người|1 đã|1 xem!|1',[]),
+('z2','Cho kênh xin một đăng ký, một lượt thích, và chia sẻ nha!',.16,.92,1,'Cho|1 kênh|1 xin|1 một|1 đăng|1 ký,|1.6 một|1 lượt|1 thích,|1.6 và|1 chia|1 sẻ|1 nha!|1',[6,9]),
 ]
 sr=v.config.sample_rate;t=0;clips=[];cap=[];S={}
 for k,x,gap,ls,p,c,br in L:
@@ -23,7 +25,7 @@ for k,x,gap,ls,p,c,br in L:
     for z in range(len(B)-1):
         g=pts[B[z]:B[z+1]];e=pts[B[z+1]][1] if B[z+1]<len(w) else s+d+.25
         cap.append({'a':g[0][1],'b':round(e,3),'w':g})
-END=10.0;N=int(END*sr);mix=np.zeros(N+sr);kid=np.zeros(N+sr)
+END=np.ceil((t+.7)*2)/2;N=int(END*sr);mix=np.zeros(N+sr);kid=np.zeros(N+sr)
 for k,s,a in clips:
     j=int(s*sr);(kid if k=='k1' else mix)[j:j+len(a)]+=a
 np.save('voice.npy',mix[:N]);np.save('kid.npy',kid[:N]);F=int(END*30)

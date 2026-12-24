@@ -1,4 +1,4 @@
-import {THREE,clamp,lerp,seg,eo,eio,back,rng} from './kit.js';import {BUILD,SH} from './sets.js';import {ENV,CAP,S as K,END} from './data.js';
+import {THREE,clamp,lerp,seg,eo,eio,back,rng} from './kit.js';import {BUILD,SH,TR} from './sets.js';import {outroText} from './outro.js';import {warp,cover} from './trans.js';import {ENV,CAP,S as K,END} from './data.js';
 const W=1080,H=1920,R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.NeutralToneMapping;R.toneMappingExposure=1.05;
 const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;},out=mk(W,H),x=out.getContext('2d',{willReadFrequently:true}),q=mk(270,480),qx=q.getContext('2d',{willReadFrequently:true}),q2=mk(270,480),qx2=q2.getContext('2d',{willReadFrequently:true});document.body.appendChild(out);
 const BG='Bungee',BA='Baloo',INK='#1a0f3a',C={};const get=i=>C[i]??=BUILD[i]();
@@ -13,14 +13,17 @@ function hud(g,T){if(!g)return;const cx=g.x*W,cy=g.y*H,k=g.k??1,s=lerp(520,340*k
 const kk=(k,f=0)=>K[k][0]+(K[k][1]-K[k][0])*f;
 const OV=[
  (u,T)=>two('BẠCH TUỘC CÓ','3 TRÁI TIM!',u+.2,0,{s1:100,s2:150,y:300,gap:160}),
- (u,T)=>{const t=kk('h2',.5);if(T<t)block('BẠCH TUỘC!',540,360,130,Y1,Y2,{pop:seg(u,.02,.25),rot:-.03});else two('MÁU CỦA NÓ','MÀU XANH!',T,t,{s1:96,s2:150,y:300,gap:155,c2:C1,d2:C2});},
- (u,T)=>{const t=kk('h3',.72);if(T<t)two('LẠ NHẤT NÈ:','KHI NÓ BƠI…',T,kk('h3',.1),{s1:96,s2:126,y:300,gap:140});else two('1 TRÁI TIM','NGỪNG ĐẬP!',T,t,{s1:100,s2:140,y:300,gap:150,c2:R1,d2:R2});},
- (u,T)=>{const t=kk('f2',.5);if(T<t)two('NÊN NÓ KHOÁI','BÒ HƠN BƠI!',T,K.f2[0],{s1:96,s2:134,y:300,gap:146});else two('CÒN BẠN?','BƠI HAY BÒ?',T,t,{s1:100,s2:134,y:300,gap:146});}];
-/* bubble wipe */
-function wipe(T){for(let i=1;i<SH.length-1;i++){const d=T-SH[i];if(Math.abs(d)>.17)continue;const S=180,WC=['#19b5f0','#8ff0ff','#1a8fd8','#fff'];for(let r=0;r<11;r++)for(let c=0;c<6;c++){const h=((r*7+c*13)%10)/10*.05;const k=d<0?seg(d,-.17+h,-.08+h):1-seg(d,.02+h,.09+h);if(k<=0)continue;const s=S*k+(k>=1?2:0);x.fillStyle=WC[(r*3+c*5+i)%4];x.fillRect(c*S+S/2-s/2,r*S+S/2-s/2,s,s);}}}
+ (u,T)=>two('BẠCH TUỘC CÓ','3 TRÁI TIM!',1,0,{s1:100,s2:150,y:300,gap:160}),
+ (u,T)=>block('BẠCH TUỘC!',540,370,136,Y1,Y2,{pop:seg(u,.04,.28),rot:-.03}),
+ (u,T)=>two('MÁU CỦA NÓ','MÀU XANH!',u,.06,{s1:100,s2:140,y:300,gap:160,c2:C1,d2:C2}),
+ (u,T)=>two('LẠ NHẤT NÈ:','KHI NÓ BƠI…',u,.12,{s1:96,s2:126,y:290,gap:140}),
+ (u,T)=>two('1 TRÁI TIM','NGỪNG ĐẬP!',u,-.05,{s1:104,s2:150,y:290,gap:156,c2:R1,d2:R2}),
+ (u,T)=>two('NÊN NÓ KHOÁI','BÒ HƠN BƠI!',u,.06,{s1:96,s2:134,y:300,gap:146}),
+ (u,T)=>two('CÒN BẠN?','BƠI HAY BÒ?',u,.1,{s1:100,s2:134,y:300,gap:146}),
+ (u,T)=>outroText(x,u,T,kk('z2',.3),kk('z2',.56),kk('z2',.8),block)];
 window.ready=(async()=>{for(const[n,u]of[[BG,'Bungee.ttf'],[BA,'Baloo.ttf']]){const f=new FontFace(n,`url(${u})`);await f.load();document.fonts.add(f);}})();
 window.draw=(T,o={})=>{let i=0;while(i<BUILD.length-1&&T>=SH[i+1]-1e-4)i++;const u=T-SH[i],d=SH[i+1]-SH[i],S=get(i);S.up(u,T,d);R.render(S.s,S.c);x.globalAlpha=1;x.globalCompositeOperation='source-over';x.drawImage(R.domElement,0,0);
  qx.globalCompositeOperation='copy';qx.drawImage(out,0,0,270,480);qx.globalCompositeOperation='multiply';qx.drawImage(q,0,0);qx.drawImage(q,0,0);qx2.globalCompositeOperation='copy';qx2.filter='blur(9px)';qx2.drawImage(q,0,0);x.globalCompositeOperation='screen';x.globalAlpha=.3;x.imageSmoothingQuality='high';x.drawImage(q2,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='source-over';
  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(14,6,48,.42)');g.addColorStop(.26,'rgba(14,6,48,0)');g.addColorStop(.64,'rgba(14,6,48,0)');g.addColorStop(1,'rgba(14,6,48,.42)');x.fillStyle=g;x.fillRect(0,0,W,H);
- if(!o.clean){OV[i](u,T,S);if(!o.nocap)caps(T);wipe(T);}return 1;};
+ warp(x,T,TR);if(!o.clean){OV[i](u,T,S);cover(x,T,TR);if(!o.nocap)caps(T);}return 1;};
 window.jpg=(T,qq=.92,o)=>{draw(T,o);return out.toDataURL('image/jpeg',qq);};
