@@ -10,3 +10,9 @@ Chiêu lừa Robux miễn phí đang lan, cách nhận ra từ xa (cần tìm ng
 - Texas: công bố 23/12/2026, 75 triệu đô chia 5 lần 15 triệu (lần đầu hạn 3/2/2027, các lần sau 1/9 hằng năm), chờ thẩm phán ký, Roblox phủ nhận cáo buộc. (WTAW bản tin của AG Paxton, TechCrunch, PPC Land, OpenClassActions)
 - FTC: công bố 22/12/2026, tòa liên bang Utah, FTC bỏ phiếu 2-0, cùng Utah và Pennsylvania, bị đơn Roblox và CEO David Baszucki. Roblox: "We disagree with these flawed claims". (FTC, TechCrunch, ABC News, The Next Web)
 - Nguồn lệch nhau: nguồn tin nói mức hẹn giờ mặc định dưới 13 tuổi khác nhau (bỏ qua), ngày nộp đơn FTC (21 hay 22/12, dùng 22/12 theo thông cáo FTC).
+
+## Shorts dọc (từ 25/12/2026)
+- `texas_s` (58 s): "Roblox trả 75 triệu đô mà không nhận lỗi?", đăng 25/12/2026 22:00, kèm link video dài KzV-YIny9LE.
+- `ftc_s` (53 s): "Chính phủ Mỹ kiện Roblox và cả giám đốc!", đăng 26/12/2026 12:00.
+- Lý do: kênh chỉ có Short dọc được xem (1.241 lượt cho 1 video 52 s, 24 video dài cộng lại ~420 lượt). Theo dõi lượt xem 2 Short này so với tập dài trước khi quyết định làm tiếp.
+- Lời nhắc hằng ngày đề xuất cho phần Shorts: PROMPT-HANG-NGAY.md (chưa áp dụng vào tác vụ, chờ người dùng duyệt).
