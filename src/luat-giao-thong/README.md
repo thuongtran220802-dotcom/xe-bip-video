@@ -24,3 +24,4 @@ Tập đã làm: 01 `den` (vượt đèn đỏ), 02 `bia` (nồng độ cồn). 
 
 ## Đăng lên Buffer
 - `uploads.buffer.com` bị chặn mạng và `upload_client_file` không chạy trong phiên đám mây (25/12/2026): đẩy mp4 lên `videos/` rồi `upload_asset` bằng link raw.githubusercontent.com theo mã commit.
+- `bubble()` trong lib.py không tự `g.pop()`: vẽ nội dung bên trong theo tọa độ của bong bóng rồi tự gọi `g.pop()`, nếu quên thì khung hình trôi dần.

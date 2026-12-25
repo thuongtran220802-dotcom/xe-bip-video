@@ -5,3 +5,5 @@
 | 02 | bia | Nồng độ cồn, không chịu thổi máy, sáng hôm sau còn cồn | 25/12/2026 10:00 |
 | 03 | dt | Cầm điện thoại khi lái xe (phiên tòa đồ vật, điện thoại kiện ông chủ) | 25/12/2026 22:00 |
 | 04 | nguoc | Đi ngược chiều (bình luận viên Mi-crô và bác Biển Cấm) | 26/12/2026 10:00 |
+| 05 | mu | Mũ bảo hiểm và cài quai (cái mũ nộp đơn xin nghỉ việc, thí nghiệm dưa hấu) | 26/12/2026 22:00 |
+| 06 | cuu | Nhường đường xe ưu tiên, không bám đuôi xe cứu thương (trò chơi điện tử, bố Tèo) | 27/12/2026 10:00 |
