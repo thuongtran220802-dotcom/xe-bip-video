@@ -167,6 +167,7 @@ def sfx_make(SC):
     def sfx(s):
         A=s.A
         for n,sp in SC.items():
+            if n not in s.at:continue
             A(n,.05,s.pop(),.25);ks=[p[0] for p in sp.get('props',[])]
             if 'coinrain' in ks:[A(n,.2+k*.22,s.coin(),.1) for k in range(8)]
             if 'gavel' in ks:[A(n,k*1.05,s.thud(),.4) for k in range(3)]

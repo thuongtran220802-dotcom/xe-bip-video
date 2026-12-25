@@ -18,3 +18,11 @@ Tập đã làm: xem `EPISODES.md`. `sc_giam.py` là mẫu chuẩn về nhịp v
 ## Quy tắc
 - Tin phải mới, có nguồn, mỗi con số khớp ít nhất 2 nguồn hoặc nguồn chính thức. Cáo buộc thì nói là cáo buộc, ghi cả phản hồi của công ty.
 - Không vẽ logo, nhân vật, giao diện của Roblox hay game khác.
+
+## Shorts dọc 1080x1920 (từ 25/12/2026)
+Mỗi tin làm thêm 1 Short 45-60 giây, ghép từ câu của tập dài (giọng đã có trong bộ nhớ đệm w/c_*.npz) + câu mời xem video dài.
+1. Trong script.py thêm `EP['<mã>_s']=_pick('<mã>',[các tag cần giữ, đúng thứ tự])+[_cs]` (3 câu đầu phải là 3 câu đầu của tập dài để dùng lại giọng đọc nhanh; nếu đổi thì sửa INTRO trong tts_s.py).
+2. Tạo `sc_<mã>_s.py`: `from sc_<mã> import *`, HOOKV=(dòng lớn, dòng nhỏ), SRCV='Nguồn: ...', WHO, `draw=make(SC,WHO);sfx=sfx_make(SC)`.
+3. `python3 tts_s.py <mã>_s` → `python3 main_v.py <mã>_s sheet .5` (xem w/<mã>_s_0.jpg) → `bash go_v.sh <mã>_s out.mp4`.
+4. Đặt lịch youtubeData.type "short", không gắn ảnh bìa (Shorts không nhận ảnh bìa qua Metricool).
+Khung dọc: cảnh ngang thu vào dải giữa (không cắt), tiêu đề lớn phía trên, phụ đề to phía dưới, nút "xem đủ ở video dài" và nguồn ở y~1470-1560 (tránh vùng giao diện Shorts ở đáy).

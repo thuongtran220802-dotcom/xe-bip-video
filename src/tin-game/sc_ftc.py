@@ -8,6 +8,7 @@ SOFT=()
 COVER=('KIỆN CẢ','GIÁM ĐỐC?','MỸ KIỆN ROBLOX')
 WHO={tag:who for who,_,tag,_ in script.EP['ftc']}
 Y='#ffd83a'
+WHO['ctas']='nu'
 def pl(t,c='#e8263c',s=70,x=1250,y=820,dl=0):return ('pill',x,y,1,{'txt':t,'c':c,'size':s,'dl':dl})
 SC={
 'hook':dict(bg='sun:#2a2f8a:#3a42ae',props=[('court',1250,560,1.2),('flags',1580,330,.5,{'f':[('FTC','#d83a5a'),('UT','#3a6ad8'),('PA','#3a8a5a')]})],head=('CHÍNH PHỦ MỸ KIỆN!',Y,100,1250,190),mood='shock'),
@@ -58,5 +59,6 @@ SC={
 'sum2':dict(bg='sun:#2a2f8a:#3a42ae',props=[('court',1250,520,1.1),pl('TÒA CHƯA PHÁN QUYẾT',s=64,y=860)],mood='n'),
 'tea':dict(bg='ground:#ffcf8a:#ff9f6a',props=[('clock',1300,470,1.2,{'sp':1.5})],head=('CHỜ TIN TIẾP',Y,80,1300,820),mood='smile'),
 'cta':dict(bg='sun:#d83a5a:#ee5272',props=[('bell',1650,330,1.0),('big',1250,260,1,{'txt':'TẬP TỚI: CHIÊU LỪA ROBUX','size':70,'w':1100}),pl('ĐĂNG KÝ KÊNH',s=84,y=800,dl=.8)],mood='smile'),
+'ctas':dict(bg='sun:#2a7ad8:#3f92f0',props=[('bell',1780,330,0.9),('big',1150,260,1,{'txt':'XEM ĐỦ 3 HỘP BÍ ẨN','size':70,'w':1000}),('pill',1150,540,1,{'txt':'Ở VIDEO DÀI TRÊN KÊNH','c':'#1fae5a','size':56,'dl':.4}),('pill',1150,800,1,{'txt':'ĐĂNG KÝ KÊNH','c':'#e8263c','size':84,'dl':.8})],mood='smile'),
 }
 draw=make(SC,WHO);sfx=sfx_make(SC)

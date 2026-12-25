@@ -8,6 +8,7 @@ SOFT=()
 COVER=('75 TRIỆU','ĐÔ!','ROBLOX CHỊU TRẢ')
 WHO={tag:who for who,_,tag,_ in script.EP['texas']}
 Y='#ffd83a'
+WHO['ctas']='nu'
 SC={
 'hook':dict(bg='sun:#d83a5a:#ee5272',props=[('coinrain',1300,520,1.3),('bag',1330,760,1.6,{'dl':.3})],head=('75 TRIỆU ĐÔ',Y,150,1250,210),mood='shock'),
 'wallet':dict(bg='sun:#2f8a5a:#3aa36c',props=[('pile',1300,800,1.3,{'n':15}),('pill',1300,260,1,{'txt':'CẢ ĐỜI TIẾT KIỆM?','c':'#e8263c','size':70})],mood='shock'),
@@ -57,5 +58,6 @@ SC={
 'sum2':dict(bg='sun:#2a7ad8:#3f92f0',props=[('shield',1250,470,1.6),('pill',1250,830,1,{'txt':'BÙ THÊM NẾU BANG KHÁC ĐÒI HƠN','c':'#1fae5a','size':52})],mood='n'),
 'fish':dict(bg='sun:#ffb27a:#ffe6b0',props=[('hook',1300,540,1.0,{'c':'#4fc3ff'})],mood='smile'),
 'cta':dict(bg='sun:#d83a5a:#ee5272',props=[('bell',1650,330,1.0),('big',1250,260,1,{'txt':'TẬP TỚI: KIỆN CẢ GIÁM ĐỐC?','size':76,'w':1100}),('pill',1250,800,1,{'txt':'ĐĂNG KÝ KÊNH','c':'#e8263c','size':84,'dl':.8})],mood='smile'),
+'ctas':dict(bg='sun:#2a7ad8:#3f92f0',props=[('bell',1780,330,0.9),('big',1150,260,1,{'txt':'XEM ĐỦ 3 HỘP BÍ ẨN','size':70,'w':1000}),('pill',1150,540,1,{'txt':'Ở VIDEO DÀI TRÊN KÊNH','c':'#1fae5a','size':56,'dl':.4}),('pill',1150,800,1,{'txt':'ĐĂNG KÝ KÊNH','c':'#e8263c','size':84,'dl':.8})],mood='smile'),
 }
 draw=make(SC,WHO);sfx=sfx_make(SC)

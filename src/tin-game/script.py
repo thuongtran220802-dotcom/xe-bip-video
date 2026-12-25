@@ -155,3 +155,12 @@ EP['ftc']=[
 ('teo','Còn tôi, đi uống trà đá chờ tin tiếp đây!','tea',0.6),
 ('nu','Tập tới: những chiêu lừa Robux miễn phí đang lan, và cách nhận ra từ xa. Đăng ký kênh để không bỏ lỡ nhé!','cta',1.0)
 ]
+
+EP['ctas']=[('nu','Xem đủ ba hộp bí ẩn trong video dài trên kênh nhé! Đăng ký để không bỏ lỡ!','ctas',1.0)]
+
+# ---- Shorts dọc: ghép từ câu của tập dài (giọng đã có sẵn trong bộ nhớ đệm) + câu mời xem video dài ----
+def _pick(ep,tags,gap=.12):
+    d={t:(w,x,t) for w,x,t,g in EP[ep]};return [(*d[t],gap) for t in tags]
+_cs=EP['ctas'][0];_cs=(_cs[0],_cs[1],_cs[2],.4)
+EP['texas_s']=_pick('texas',['hook','wallet','nofault','deny','five','tiny','judge','m3','agecheck','adult','robux'])+[_cs]
+EP['ftc_s']=_pick('ftc',['hook','boss','week','who','notverdict','m1','signup','noparent','birthday','ceo','disagree','twoviews'])+[_cs]
