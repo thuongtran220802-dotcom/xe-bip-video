@@ -1,10 +1,12 @@
 # Tập đã làm
 - `giam` (25/12/2026 06:00): Roblox hụt 14 triệu người chơi mỗi ngày, vì sao doanh thu vẫn tăng. Cuối tập hẹn tập sau: vụ 75 triệu đô với bang Texas.
+- `texas` (25/12/2026 19:00): Roblox trả 75 triệu đô cho bang Texas, vì sao và điều gì thay đổi cho nhà có trẻ con. Hẹn tập sau: vụ FTC kiện cả CEO (làm tập `ftc`).
+- `ftc` (26/12/2026 06:00): FTC cùng Utah và Pennsylvania kiện Roblox và CEO Baszucki (cáo buộc, phản hồi của Roblox). Hẹn tập sau: chiêu lừa Robux miễn phí và cách nhận ra.
 
 # Đã hứa với người xem, làm NGAY TẬP KẾ TIẾP
-Vụ 75 triệu đô với Texas. Dữ kiện đã đọc từ nguồn ngày 24/12/2026 (kiểm lại xem có gì mới):
-- Công bố 23/12/2026: Roblox đồng ý trả 75 triệu đô, chia 5 lần 15 triệu, lần đầu hạn 3/2/2027. Còn chờ thẩm phán ký. Roblox không nhận lỗi, phủ nhận cáo buộc. Texas kiện từ 11/2025, cáo buộc quảng cáo sai về mức an toàn cho trẻ. (texasscorecard.com 23/12, pocketgamer.biz 24/12)
-- Phải làm: ai muốn chat cũng phải kiểm tra tuổi, tự khai ngày sinh không tính; người lớn không được chat với người dưới 16 nếu không phải "bạn tin cậy"; dưới 13 thêm bạn tin cậy cần bố mẹ đồng ý; chuyển Robux dưới 16 cần bố mẹ duyệt; tắt thông báo 22h-6h cho dưới 13; hạn 31/12/2027 bố mẹ hẹn được giờ chơi cho dưới 16. (texasscorecard.com)
-- Điều khoản bất ngờ: nếu bang lớn khác được đền cao hơn tính theo đầu người dùng dưới 16, Roblox phải bù thêm cho Texas. (pocketgamer.biz, thecompanychronicle.com)
-- 21/12/2026: FTC cùng bang Utah và Pennsylvania kiện Roblox và CEO David Baszucki ở tòa liên bang Utah, cáo buộc gây hiểu lầm cho phụ huynh về an toàn. Roblox: "We disagree with these flawed claims". (Reuters qua investing.com, qz.com, baotintuc.vn 23/12)
-- Không nguồn nào nói thỏa thuận Texas áp dụng ngoài bang này.
+Chiêu lừa Robux miễn phí đang lan, cách nhận ra từ xa (cần tìm nguồn mới: FTC, báo công nghệ, trang hỗ trợ của Roblox). Không hứa Robux miễn phí, không hướng dẫn hack.
+
+# Dữ kiện đã kiểm (dùng lại nếu cần)
+- Texas: công bố 23/12/2026, 75 triệu đô chia 5 lần 15 triệu (lần đầu hạn 3/2/2027, các lần sau 1/9 hằng năm), chờ thẩm phán ký, Roblox phủ nhận cáo buộc. (WTAW bản tin của AG Paxton, TechCrunch, PPC Land, OpenClassActions)
+- FTC: công bố 22/12/2026, tòa liên bang Utah, FTC bỏ phiếu 2-0, cùng Utah và Pennsylvania, bị đơn Roblox và CEO David Baszucki. Roblox: "We disagree with these flawed claims". (FTC, TechCrunch, ABC News, The Next Web)
+- Nguồn lệch nhau: nguồn tin nói mức hẹn giờ mặc định dưới 13 tuổi khác nhau (bỏ qua), ngày nộp đơn FTC (21 hay 22/12, dùng 22/12 theo thông cáo FTC).
