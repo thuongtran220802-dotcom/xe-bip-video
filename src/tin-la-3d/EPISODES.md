@@ -6,3 +6,5 @@
 | 2026-12-24 | Rồng Nhí đấu Trùm Đá | đánh nhau vui 60 giây | chưa đăng |
 | 2026-12-24 | Radar dõi theo ông già Noel | radar quân đội theo dõi ông già Noel, cuộc gọi nhầm 1955 | tranthuong4565 |
 | 2026-12-24 | Bạch tuộc có 3 trái tim | bản thử 14 giây: 3 tim, máu xanh, tim ngừng khi bơi | tranthuong4565 |
+| 2026-12-25 | Thú bé xíu trốn loài người | chuột chù Sorex miipuvuchi, loài thú trên cạn mới gặp ở Mỹ sau 88 năm (tin hot tháng 12/2026) | tranthuong4565 |
+| 2026-12-25 | Thi chạy Olympic bằng xe hơi | marathon Olympic St. Louis 1904: đi xe hơi, táo hư, chó rượt | tranthuong4565 |
