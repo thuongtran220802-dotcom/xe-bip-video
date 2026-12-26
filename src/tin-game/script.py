@@ -216,7 +216,7 @@ EP['scam']=[
 ('nu','Tập tới: Roblox cho gõ vài câu là ra cả một trò chơi, thật hay đùa? Đăng ký kênh để không bỏ lỡ nhé!','cta',1.0),
 ]
 
-SHOW+=[('chín mươi phần trăm','90%'),('ngày tám','ngày 8'),('chín tuổi','9 tuổi'),('tháng bảy','tháng 7'),('Ca-na-đa','Canada'),('Niu Di-lân','New Zealand'),('Xin-ga-po','Singapore'),('Xéc-bi-a','Serbia'),('một triệu ba','1,3 triệu')]
+SHOW+=[('chín mươi phần trăm','90%'),('ngày tám','ngày 8'),('chín tuổi','9 tuổi'),('tháng bảy','tháng 7'),('Ca-na-đa','Canada'),('Niu Di-lân','New Zealand'),('Xin-ga-po','Singapore'),('Xéc-bi','Serbia'),('Xing-ga-po','Singapore'),('một triệu ba','1,3 triệu')]
 EP['build']=[
 ('nu','Roblox cho người chơi gõ vài câu là ra một trò chơi, và hơn ba trăm nghìn trò đã ra đời như thế!','hook',.1),
 ('teo','Ba trăm nghìn trò? Tôi gõ cả đời còn chưa xong cái bảng lương!','pay',.1),
@@ -233,7 +233,7 @@ EP['build']=[
 ('bam','Theo hai trang tin công nghệ, người dùng phải từ chín tuổi, và đã xác minh tuổi.','age',.3),
 ('teo','Chín tuổi đã làm ra game? Hồi chín tuổi, tôi chỉ làm ra vết bẩn trên áo!','tiny',.35),
 ('nu','Trước đó, Build đã thử nghiệm ở năm nước.','alpha',.25),
-('bam','Gồm Ca-na-đa, Niu Di-lân, Xin-ga-po, Xéc-bi-a và Thái Lan.','five',.3),
+('bam','Gồm Ca-na-đa, Niu Di-lân, Xing-ga-po, Xéc-bi, và Thái Lan.','five',.3),
 ('teo','Còn Việt Nam thì sao?','vn',.3),
 ('bam','Roblox hẹn mở toàn cầu vào năm hai nghìn không trăm hai mươi bảy. Chưa thấy nguồn nào nói riêng về Việt Nam.','later',.35),
 ('nu','Hộp bí ẩn số hai: những con số bất ngờ!','m2',.3),
@@ -241,6 +241,7 @@ EP['build']=[
 ('bam','Và họ đã đăng lên hơn ba trăm nghìn trò chơi.','games',.3),
 ('bam','Chia ra, cứ khoảng bốn người dùng thử, thì ra đời một trò chơi.','ratio',.3),
 ('teo','Vậy là nhà nhà làm game, người người làm game!','wow',.35),
+('bam','Nhưng làm ra là một chuyện, có người chơi hay không lại là chuyện khác.','reach',.3),
 ('nu','Roblox còn nói, chi phí cho mỗi câu lệnh đã giảm khoảng chín mươi phần trăm, từ giữa tháng chín đến đầu tháng mười hai.','cost',.3),
 ('teo','Giảm chín mươi phần trăm? Sao giá rau ngoài chợ không chịu giảm theo?','veg',.35),
 ('bam','Rẻ hơn thì Roblox mới dám mở cho nhiều người dùng. Đó là cách hiểu hợp lý.','why',.3),
@@ -252,6 +253,7 @@ EP['build']=[
 ('nu','Mặc định, trò làm từ Build chỉ dành cho người chơi từ mười sáu tuổi trở lên.','sixteen',.3),
 ('bam','Muốn đến tay trẻ nhỏ, phải qua thêm bước kiểm duyệt, như các trò khác, mới vào được tài khoản dành cho trẻ.','review',.3),
 ('teo','Thế là trò chơi sếp hóa cá của tôi, trẻ con chưa được chơi rồi. May quá!','kidjoke',.35),
+('nu','Tóm gọn: có hai cổng. Một cổng cho người làm, từ chín tuổi, và một cổng cho người chơi, mặc định từ mười sáu tuổi.','gate',.3),
 ('nu','Mấy ngày qua có hai tin pháp lý lớn, nên chuyện an toàn cho trẻ em càng được soi kỹ.','news',.3),
 ('teo','Vậy phụ huynh như tôi nên làm gì?','ask',.3),
 ('nu','Mẹo một: mở tài khoản của con, xem tuổi khai đã đúng chưa, vì quyền truy cập phụ thuộc vào tuổi.','tip1',.3),
