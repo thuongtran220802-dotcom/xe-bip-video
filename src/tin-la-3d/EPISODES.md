@@ -9,3 +9,5 @@
 | 2026-12-25 | Thú bé xíu trốn loài người | chuột chù Sorex miipuvuchi, loài thú trên cạn mới gặp ở Mỹ sau 88 năm (tin hot tháng 12/2026) | tranthuong4565 |
 | 2026-12-25 | Thi chạy Olympic bằng xe hơi | marathon Olympic St. Louis 1904: đi xe hơi, táo hư, chó rượt | tranthuong4565 |
 | 2026-12-25 | Chúc thi tốt: cấm máy bay vì bài thi | kỳ thi đại học Hàn Quốc 11/2026, mẹo may mắn mùa thi, lời chúc thi tốt | tranthuong4565 |
+| 2026-12-26 | Con bê rơi hố, lộ ra hang động | bê con rơi hố sụt ở Tennessee ngày 21/12/2026, cứu hộ thấy hang lớn (tin hot tháng 12/2026); đá vôi, 10.000 hang, chó Robot tìm ra hang Lascaux 1940 | tranthuong4565 |
+| 2026-12-26 | 76 con hải ly nhảy dù | Idaho 1948: thả hải ly bằng dù vào rừng sâu, hải ly thử nghiệm Geronimo, cuốn phim thất lạc | tranthuong4565 |
