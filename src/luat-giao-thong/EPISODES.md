@@ -7,3 +7,5 @@
 | 04 | nguoc | Đi ngược chiều (bình luận viên Mi-crô và bác Biển Cấm) | 26/12/2026 10:00 |
 | 05 | mu | Mũ bảo hiểm và cài quai (cái mũ nộp đơn xin nghỉ việc, thí nghiệm dưa hấu) | 26/12/2026 22:00 |
 | 06 | cuu | Nhường đường xe ưu tiên, không bám đuôi xe cứu thương (trò chơi điện tử, bố Tèo) | 27/12/2026 10:00 |
+| 07 | via | Đi xe máy trên vỉa hè (bản tin bão của cô Mây, bác Vỉa Hè) | 27/12/2026 22:00 |
+| 08 | cho | Chở quá số người (hãng bay anh Tèo, xe máy cơ trưởng, con gà) | 28/12/2026 10:00 |
