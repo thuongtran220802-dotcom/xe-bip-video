@@ -3,6 +3,8 @@
 - `texas` (25/12/2026 19:00): Roblox trả 75 triệu đô cho bang Texas, vì sao và điều gì thay đổi cho nhà có trẻ con. Hẹn tập sau: vụ FTC kiện cả CEO (làm tập `ftc`).
 - `ftc` (26/12/2026 06:00): FTC cùng Utah và Pennsylvania kiện Roblox và CEO Baszucki (cáo buộc, phản hồi của Roblox). Hẹn tập sau: chiêu lừa Robux miễn phí và cách nhận ra.
 
+- `scam` (26/12/2026 19:00): chiêu lừa Robux miễn phí và cách nhận ra (4 cách tiếp cận, 4 dấu hiệu, 4 bước cứu tài khoản). Nguồn: Roblox Support (trang chính thức), hãng bảo mật ESET 10/2026, Gridinsoft 11/2025. Hẹn tập sau: Roblox Build (gõ lời ra trò chơi) - làm tập `build`.
+
 # Đã hứa với người xem, làm NGAY TẬP KẾ TIẾP
 Chiêu lừa Robux miễn phí đang lan, cách nhận ra từ xa (cần tìm nguồn mới: FTC, báo công nghệ, trang hỗ trợ của Roblox). Không hứa Robux miễn phí, không hướng dẫn hack.
 
