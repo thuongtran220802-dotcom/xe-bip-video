@@ -9,3 +9,5 @@
 | 06 | cuu | Nhường đường xe ưu tiên, không bám đuôi xe cứu thương (trò chơi điện tử, bố Tèo) | 27/12/2026 10:00 |
 | 07 | via | Đi xe máy trên vỉa hè (bản tin bão của cô Mây, bác Vỉa Hè) | 27/12/2026 22:00 |
 | 08 | cho | Chở quá số người (hãng bay anh Tèo, xe máy cơ trưởng, con gà) | 28/12/2026 10:00 |
+| 09 | xi | Rẽ, chuyển làn không bật xi nhan (thầy bói Cú Mèo, bé Xi Nhan, Tèo hỏi cưới Nụ) | 28/12/2026 22:00 |
+| 10 | bo | Nhường người đi bộ qua vạch (phim thế giới hoang dã, bác Ống Nhòm, Ngựa Vằn, bà cụ trả ví) | 29/12/2026 10:00 |
