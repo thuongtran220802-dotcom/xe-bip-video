@@ -1,6 +1,6 @@
 # Video luật giao thông vui (TikTok dọc 1080x1920)
 
-Tập đã làm: 01 `den` (vượt đèn đỏ), 02 `bia` (nồng độ cồn). Danh sách đầy đủ ở `EPISODES.md`.
+Danh sách tập đã làm ở `EPISODES.md`.
 
 ## Làm một tập mới, mã `<ep>` (chữ thường không dấu)
 1. `bash setup.sh` một lần.

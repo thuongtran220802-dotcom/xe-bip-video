@@ -11,3 +11,5 @@
 | 08 | cho | Chở quá số người (hãng bay anh Tèo, xe máy cơ trưởng, con gà) | 28/12/2026 10:00 |
 | 09 | xi | Rẽ, chuyển làn không bật xi nhan (thầy bói Cú Mèo, bé Xi Nhan, Tèo hỏi cưới Nụ) | 28/12/2026 22:00 |
 | 10 | bo | Nhường người đi bộ qua vạch (phim thế giới hoang dã, bác Ống Nhòm, Ngựa Vằn, bà cụ trả ví) | 29/12/2026 10:00 |
+| 11 | rua | Chạy quá tốc độ (cổ tích cụ Rùa thách đua Tèo tai thỏ, cô Sách kể chuyện) | 29/12/2026 22:00 |
+| 12 | bien | Che, bẻ cong, dán biển số xe (thám tử Kính Lúp, anh Biển Số đeo khẩu trang) | 30/12/2026 10:00 |
