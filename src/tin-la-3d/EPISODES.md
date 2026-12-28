@@ -13,3 +13,5 @@
 | 2026-12-26 | 76 con hải ly nhảy dù | Idaho 1948: thả hải ly bằng dù vào rừng sâu, hải ly thử nghiệm Geronimo, cuốn phim thất lạc | tranthuong4565 |
 | 2026-12-27 | Gấu trúc trắng tinh | gấu trúc trắng toàn thân ở Ngọa Long, Tứ Xuyên: 135 máy ảnh bẫy, 7 năm theo dõi, mắt mũi hồng, bé trắng thứ hai năm 2024 (tin hot tháng 12/2026) | tranthuong4565 |
 | 2026-12-27 | Cây mọc ra mì Ý | trò đùa Cá tháng Tư 1957 của đài BBC: cây mì Ý ở Thụy Sĩ, 8 triệu người xem, hàng trăm người gọi hỏi cách trồng | tranthuong4565 |
+| 2026-12-28 | Mèo la to nhất thế giới | mèo điếc Donut ở Nottingham (Anh) lập kỷ lục Guinness tiếng meo to nhất, 82,7 đề-xi-ben, công bố 18/12/2026 (tin hot tháng 12/2026); im re khi giám khảo tới nhà; mèo lớn ít meo với nhau | tranthuong4565 |
+| 2026-12-28 | Bầy vịt nhựa vượt đại dương | 28.800 đồ chơi nhà tắm rớt khỏi tàu chở hàng ngày 10/1/1992: vịt, hải ly, rùa, ếch; dạt vô Alaska, dò dòng hải lưu, vòng xoay 3 năm, băng Bắc Cực, con ếch ở Scotland | tranthuong4565 |
