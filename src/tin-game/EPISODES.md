@@ -8,9 +8,11 @@
 
 - `luat` (27/12/2026 19:00): luật chơi game ở Việt Nam, Nghị định 147/2024/NĐ-CP Điều 39 (dưới 18 tuổi: 60 phút/trò, 180 phút/ngày, cảnh báo 30 phút, dưới 16 tuổi cha mẹ đăng ký và giám sát). Nguồn: văn bản Điều 39, báo Quảng Ninh, Đời sống và Pháp luật, VietNamNet. Giới hạn 180 phút của Roblox VNG chỉ do trang công nghệ nói, chưa có thông báo chính thức. Hẹn tập sau: vụ kiện gom về một tòa (`kien`).
 - `kien` (28/12/2026 06:00): MDL 3166, 203 vụ (báo cáo 1/12/2026), tòa Bắc California, không phải kiện tập thể, điều trần trọng tài 13/1/2027. Hẹn tập sau: Roblox 2026 nhìn lại (làm tập `nam2026`).
+- `nam2026` (28/12/2026 19:00): Roblox 2026 nhìn lại (3 hộp: người chơi và tiền bạc, các vụ kiện, bố mẹ làm gì). Chỉ dùng dữ kiện đã kiểm của các tập trước. Hẹn tập sau: quảng cáo video trước khi vào game (`qc`).
+- `qc` (29/12/2026 06:00): Roblox chiếu quảng cáo video (pre-roll) trước game trên điện thoại từ 15/12/2026: bỏ qua sau 5 giây, miễn cho game trả phí và Roblox Plus, nhà làm game nhận 70% bằng Robux, không tắt được, quảng cáo qua kiểm duyệt. Nguồn: Roblox DevForum 14/12 (chính thức), PocketGamer.biz 15/12, PPC Land 18/12. Chưa rõ: người dưới 13 tuổi có thấy không, nước nào trong đợt đầu. Hẹn tập sau: "chuyện nóng của Roblox sau Giáng sinh" (chọn tin mới khi làm, chưa hứa tin cụ thể).
 
 # Đã hứa với người xem, làm NGAY TẬP KẾ TIẾP
-Roblox 2026 nhìn lại (`nam2026`): tổng hợp các tập đã làm (14 triệu người chơi, Texas 75 triệu đô, FTC, Robux lừa đảo, Build, luật VN, MDL 3166). Chỉ dùng dữ kiện đã kiểm trong file này.
+Chưa có lời hứa cụ thể. Tìm tin Roblox mới nhất (1-7 ngày) rồi chọn. Gợi ý đã kiểm: chính sách trò cho đăng nội dung tự do chỉ cho 16+ (Roblox DevForum 11/12/2026, một nguồn chính thức, Roblox hẹn cập nhật đầu 2027).
 
 # Dữ kiện đã kiểm (dùng lại nếu cần)
 - Texas: công bố 23/12/2026, 75 triệu đô chia 5 lần 15 triệu (lần đầu hạn 3/2/2027, các lần sau 1/9 hằng năm), chờ thẩm phán ký, Roblox phủ nhận cáo buộc. (WTAW bản tin của AG Paxton, TechCrunch, PPC Land, OpenClassActions)
@@ -27,3 +29,6 @@ Roblox 2026 nhìn lại (`nam2026`): tổng hợp các tập đã làm (14 tri�
 
 - Luật VN (kiểm 27/12/2026): NĐ 147/2024/NĐ-CP ban hành 9/11/2024, hiệu lực 25/12/2024; Điều 39 khoản 1 điểm e: dưới 18 tuổi không quá 60 phút/trò và 180 phút/ngày (0h-24h); cảnh báo mỗi 30 phút; dưới 16 tuổi cha mẹ đăng ký tài khoản và giám sát; xác thực số điện thoại. Không có nguồn nào nêu mức phạt. Phạm vi G1 hay cả G1-G4: nguồn lệch (VietNamNet nói mở rộng).
 - MDL 3166 (kiểm 27/12/2026, nguồn thương mại, chưa hồ sơ tòa): 203 vụ chờ (JPML 1/12/2026), 85 vụ đầu năm, 196 vào 2/11; N.D. Cal.; gộp 12/2025; không kiện tập thể, không quỹ chi trả; điều trần trọng tài 13/1/2027. Chỉ một nguồn: danh sách bang đã dàn xếp, lịch xử.
+
+- Quảng cáo pre-roll (kiểm 28/12/2026): DevForum 14/12/2026 (18:00 UTC) "Pre-Roll Ads: A New Way to Earn on Roblox": từ 15/12 mở dần cho nhóm nhỏ người chơi di động (iOS, Android) trong game miễn phí; bỏ qua sau 5 giây; miễn game Paid Access và Roblox Plus; 70% doanh thu bằng Earned Robux (như Rewarded Video); nhà phát triển không tắt được; kiểm duyệt theo Community Standards, Advertising Standards, age-appropriateness guidelines; giới hạn tần suất khi triển khai (không nêu số); game cần chỉnh cách vào game thấy từ 15/2/2027. Không nguồn nào nêu giới hạn tuổi người xem hay nước áp dụng. FAQ ghi ngày thanh toán "January 25, 2026" (có vẻ lỗi năm), bỏ qua.
+- Lỗi đã gặp: SHOW chạy theo thứ tự, mục ngắn ('ba mươi', 'một trăm') đứng trước làm hỏng số dài ('một trăm ba mươi tám'). Đã thêm `SHOW[:0]=[...]` cuối script.py để đặt số dài lên đầu. Cảnh dùng lay='st' chỉ dành cho câu của Nụ (tọa độ trong màn hình 1080x600); câu của Tèo/Bấm dùng nền thường, đạo cụ ở x~1300.
