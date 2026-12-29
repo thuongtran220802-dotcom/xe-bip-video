@@ -14,3 +14,4 @@
 | 11 | rua | Chạy quá tốc độ (cổ tích cụ Rùa thách đua Tèo tai thỏ, cô Sách kể chuyện) | 29/12/2026 22:00 |
 | 12 | bien | Che, bẻ cong, dán biển số xe (thám tử Kính Lúp, anh Biển Số đeo khẩu trang) | 30/12/2026 10:00 |
 | 13 | ma | Không bật đèn xe ban đêm, đèn hư, đèn chiếu gần (phòng khám bác sĩ Đom Đóm, anh Ma đội nón lá bị xe không đèn hù) | 30/12/2026 22:00 |
+| 14 | cao | Xe máy vào đường cao tốc; ô tô lùi, quay đầu, dừng đỗ trên cao tốc (phi hành gia Tèo, bé Vệ Tinh, sườn bay quanh trái đất) | 31/12/2026 10:00 |
