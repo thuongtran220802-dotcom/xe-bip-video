@@ -22,7 +22,7 @@ SC={
 'two':dict(lay='st',props=[L(('Tài khoản phụ huynh riêng',G_),('Quản lý từ xa',G_),gap=.9)],head=('CÁCH 1',Y,56,540,90),mood='n'),
 'ondev':dict(lay='st',props=[('phone',300,400,.7,{'msgs':ph(('Trên máy của con','#4a78d8'),('Không cần tài khoản',G_))}),('check',760,400,.8)],head=('CÁCH 2',Y,56,540,80),mood='n'),
 'nodev':dict(bg='world',props=[('phone',1300,560,.9,{'msgs':ph(('1 thiết bị','#4a78d8'))}),pl('KHÔNG CẦN MÁY THỨ 2',c=G_,s=44,x=1450,y=170)],mood='smile'),
-'phone1':dict(bg='room',props=[('crowd',1150,860,.7,{'n':3,'gap':170}),pl('1 ĐIỆN THOẠI, 3 NGƯỜI',s=44,x=1450,y=300)],mood='shock'),
+'phone1':dict(bg='ground:#ffd9a0:#ffb877',props=[('crowd',1150,860,.7,{'n':3,'gap':170}),pl('1 ĐIỆN THOẠI, 3 NGƯỜI',s=44,x=1450,y=300)],mood='shock'),
 'login':dict(bg='grad:#4a3a7a:#6a4a9a',props=[('phone',1250,560,.8,{'msgs':ph(('Email 1',R),('Email 2','#ff9a2e'))}),('phone',1650,560,.8,{'rot':.05,'msgs':ph(('Đăng nhập','#4a78d8'))})],mood='n'),
 'hand':dict(bg='ground:#ffd9a0:#ffb877',props=[('phone',1150,560,.8,{'msgs':ph(('Bị giới hạn',R))}),('kid',1700,860,1.2,{'c':'#4fc3ff'}),pl('ĐƯA MÁY CHO BỐ MẸ',c=B_,s=40,x=1480,y=170)],mood='n'),
 'onboard':dict(lay='st',props=[L(('Làm 1 lần',G_),('Cho phép',G_),('Hoặc từ chối',R))],head=('THIẾT LẬP',Y,56,540,90),mood='n'),
@@ -63,3 +63,10 @@ SC={
 'cta':dict(bg='sun:#d83a5a:#ee5272',props=[('bell',1650,330,1.0),('big',1150,260,1,{'txt':'TẬP TỚI: TIN NÓNG MỚI NHẤT','size':50,'w':1000}),pl('ĐĂNG KÝ KÊNH',s=84,y=800,dl=.8)],mood='smile'),
 }
 draw=make(SC,WHO);sfx=sfx_make(SC)
+
+def cover(g):
+    sun(g,.4,'#ffb000','#ffcf2e',1350,560)
+    pad(g,1640,780,1.2,.6,'shock',(-.6,-.5),1,rot=.12,la=(-190,-120),ra=(190,-120),legs=False)
+    teo(g,1180,1240,2.35,.95,1,mood='shock',lk=(-.4,-.4),lh=(-150,-150),rh=(120,-160),bl=0)
+    g.box(60,28,600,92,30,'#d8203c',6,soft=False);g.ell(108,74,16,16,'#fff',0,soft=False);g.tx('TIN NÓNG ROBLOX',142,94,56,'#fff',al='l')
+    g.tx('BỐ MẸ',60,385,205,'#ffffff',F1,24,'#1b1033','l',820);g.tx('QUẢN',60,650,235,'#e8203c',F1,24,'#ffffff','l',900);g.box(60,790,800,160,30,'#1b1033',0,soft=False);g.tx('ROBLOX!',460,905,104,'#ffd83a',F1,maxw=740)
