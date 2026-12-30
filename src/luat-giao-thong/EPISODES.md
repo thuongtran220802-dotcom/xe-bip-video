@@ -16,3 +16,4 @@
 | 13 | ma | Không bật đèn xe ban đêm, đèn hư, đèn chiếu gần (phòng khám bác sĩ Đom Đóm, anh Ma đội nón lá bị xe không đèn hù) | 30/12/2026 22:00 |
 | 14 | cao | Xe máy vào đường cao tốc; ô tô lùi, quay đầu, dừng đỗ trên cao tốc (phi hành gia Tèo, bé Vệ Tinh, sườn bay quanh trái đất) | 31/12/2026 10:00 |
 | 15 | coi | Bấm còi ban đêm (22h-5h) và bấm còi liên tục trong khu đông dân cư (cuộc thi Giọng Hát Còi Vàng, giám khảo ông Trăng, mèo rớt nồi cháo) | 31/12/2026 22:00 |
+| 16 | gan | Không giữ khoảng cách an toàn, bám đuôi xe trước, khoảng cách theo tốc độ (đường dây nóng tình yêu, chị Đài, em Đèn Hậu, Nụ ngồi cách Tèo 35 mét) | 01/01/2027 10:00 |
