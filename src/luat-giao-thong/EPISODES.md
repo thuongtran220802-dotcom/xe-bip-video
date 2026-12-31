@@ -18,3 +18,4 @@
 | 15 | coi | Bấm còi ban đêm (22h-5h) và bấm còi liên tục trong khu đông dân cư (cuộc thi Giọng Hát Còi Vàng, giám khảo ông Trăng, mèo rớt nồi cháo) | 31/12/2026 22:00 |
 | 16 | gan | Không giữ khoảng cách an toàn, bám đuôi xe trước, khoảng cách theo tốc độ (đường dây nóng tình yêu, chị Đài, em Đèn Hậu, Nụ ngồi cách Tèo 35 mét) | 01/01/2027 10:00 |
 | 17 | guong | Gương chiếu hậu xe máy, ô tô, chỉnh gương, điểm mù (Gương Thần đội vương miện, gương tí hon đeo kính đen, Nụ bị bỏ quên ở cây xăng) | 01/01/2027 22:00 |
+| 18 | cua | Mở cửa ô tô không an toàn, mở bằng tay xa cửa, hé cửa rồi mới mở (phái võ Mở Cửa, sư phụ Cánh Cửa râu bạc, bà bán trứng, quán phở đóng cửa) | 02/01/2027 10:00 |
