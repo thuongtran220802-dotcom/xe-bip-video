@@ -19,3 +19,5 @@
 | 16 | gan | Không giữ khoảng cách an toàn, bám đuôi xe trước, khoảng cách theo tốc độ (đường dây nóng tình yêu, chị Đài, em Đèn Hậu, Nụ ngồi cách Tèo 35 mét) | 01/01/2027 10:00 |
 | 17 | guong | Gương chiếu hậu xe máy, ô tô, chỉnh gương, điểm mù (Gương Thần đội vương miện, gương tí hon đeo kính đen, Nụ bị bỏ quên ở cây xăng) | 01/01/2027 22:00 |
 | 18 | cua | Mở cửa ô tô không an toàn, mở bằng tay xa cửa, hé cửa rồi mới mở (phái võ Mở Cửa, sư phụ Cánh Cửa râu bạc, bà bán trứng, quán phở đóng cửa) | 02/01/2027 10:00 |
+| 19 | do | Đỗ xe sai chỗ: ngã tư, cổng cơ quan, che biển báo, hàng đôi, gây ùn tắc, chỗ lấy nước chữa cháy (Xe Mập đội mũ ngủ đi tìm giường, bà Biển Báo, bác Cổng, khách sạn Bãi Xe, Nụ đỗ chặn đầu) | 02/01/2027 22:00 |
+| 20 | tre | Trẻ em trên ô tô: không ngồi cùng hàng ghế lái, thiết bị an toàn, cài dây (bé Bon tuyển vệ sĩ, Cánh Tay, Gối Ôm, Ghế Nhí, quả sầu riêng, bố Tèo quên cài dây) | 03/01/2027 10:00 |
