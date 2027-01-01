@@ -769,7 +769,7 @@ EP['qua']=[
 ('nu','Tập tới: tin nóng Roblox mới nhất của đầu năm hai nghìn không trăm hai mươi bảy. Đăng ký kênh, để không bỏ lỡ nhé!','cta',1.0),
 ]
 SHOW[:0]=[('Ghíp-xờ-plô-giần','Giftsplosion'),('hai nghìn không trăm lẻ bảy','2007'),('hai nghìn không trăm mười lăm','2015'),('mười một năm','11 năm'),('ba mươi mốt','31'),('hai mươi mốt','21'),('hai mươi sáu','26'),('mười bảy','17'),('hai mươi chín','29'),('mười phút','10 phút'),('một trăm bốn mươi bảy','147')]
-SHOW[:0]=[('một nghìn năm trăm đô','1.500 đô'),('năm mươi sáu ngày','56 ngày'),('hai mươi tám ngày','28 ngày'),('bốn tháng mười hai','4 tháng 12'),('mười tám tháng mười hai','18 tháng 12'),('mười bốn tháng một','14 tháng 1'),('một tháng ba','1 tháng 3'),('một tháng một','1 tháng 1'),('một đô rưỡi','1,50 đô'),('hai mươi xu','20 xu'),('năm xu','5 xu'),('mười xu','10 xu'),('năm mươi đô','50 đô'),('một nghìn','1.000'),('một triệu','1 triệu'),('xê-pê-em','CPM'),('em-xê-pê','MCP'),('mười tám phần trăm','18%'),('ba trăm năm mươi','350'),('hơn hai mươi','hơn 20'),('Ô-pần Cờ-lao','Open Cloud'),('Ra-tơ','Reuters')]
+SHOW[:0]=[('một nghìn năm trăm đô','1.500 đô'),('năm mươi sáu ngày','56 ngày'),('hai mươi tám ngày','28 ngày'),('bốn tháng mười hai','4 tháng 12'),('mười tám, tháng mười hai','18 tháng 12'),('mười tám tháng mười hai','18 tháng 12'),('mười bốn tháng một','14 tháng 1'),('một tháng ba','1 tháng 3'),('một tháng một','1 tháng 1'),('một đô rưỡi','1,50 đô'),('hai mươi xu','20 xu'),('năm xu','5 xu'),('mười xu','10 xu'),('năm mươi đô','50 đô'),('một nghìn','1.000'),('một triệu','1 triệu'),('xê-pê-em','CPM'),('em-xê-pê','MCP'),('mười tám phần trăm','18%'),('ba trăm năm mươi','350'),('hơn hai mươi','hơn 20'),('Ô-pần Cờ-lao','Open Cloud'),('Ra-tơ','Reuters')]
 EP['phi']=[
 ('nu','Một tháng ba! Đó là ngày mới mà Roblox dời khoản phí quảng cáo sang, chứ không còn là đầu năm!','hook',.1),
 ('teo','Phí gì mà dời được? Hóa đơn điện nhà tôi có bao giờ chịu dời đâu!','wallet',.1),
@@ -820,7 +820,7 @@ EP['phi']=[
 EP['mcp']=[
 ('nu','Hơn ba trăm năm mươi điểm kết nối mới, và một Studio không có cửa sổ! Tin Roblox dành cho trí tuệ nhân tạo!','hook',.1),
 ('teo','Phòng không cửa sổ à? Giống phòng họp công ty tôi, ngột ngạt y hệt!','boss',.1),
-('bam','Đây là tin chính thức của Roblox, trên diễn đàn nhà phát triển, ngày mười tám tháng mười hai.','src',.1),
+('bam','Đây là tin chính thức của Roblox, đăng trên diễn đàn nhà phát triển, vào ngày mười tám, tháng mười hai.','src',.1),
 ('nu','Hôm nay ta mở ba hộp bí ẩn, hộp cuối cùng có mẹo cho bố mẹ!','boxes',.25),
 ('nu','Hộp bí ẩn số một: Studio không cửa sổ là gì?','m1',.3),
 ('nu','Studio là phần mềm mà người ta dùng để làm game Roblox.','studio',.3),

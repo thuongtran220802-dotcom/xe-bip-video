@@ -24,7 +24,7 @@ def L(*it,gap=.8):return ('list',540,170,1.2,{'items':list(it),'gap':gap})
 def bg(t,c=Y,s=130,x=1350,y=300,w=900,dl=0):return ('big',x,y,1,{'txt':t,'size':s,'w':w,'c':c,'dl':dl})
 SC={
 'hook':dict(bg='sun:#2a2f8a:#3a42ae',props=[('winless',1150,560,1.0),bg('350+',s=150,x=1620,y=300,w=560),pl('ĐIỂM KẾT NỐI MỚI',s=46,x=1500,y=860,dl=.5)],mood='shock'),
-'boss':dict(bg='room',props=[('winless',1300,540,1.0),pl('KHÔNG CỬA SỔ',R,s=50,x=1300,y=300)],mood='shock'),
+'boss':dict(bg='room',props=[('winless',1300,540,1.0),pl('KHÔNG CỬA SỔ',R,s=50,x=1300,y=830)],mood='shock'),
 'src':dict(bg='grad:#2f8a5a:#3aa36c',props=[('doc',1300,500,1.0,{'h':'DIỄN ĐÀN NHÀ PHÁT TRIỂN','sub':'tin chính thức 18/12','stamp':'CHÍNH THỨC','sc':G_,'sd':1.0})],mood='n'),
 'boxes':dict(bg='sun:#2a2f8a:#3a42ae',props=[('boxes',1000,640,1.1)],head=('3 HỘP BÍ ẨN',Y,90,1350,240),mood='smile'),
 'm1':dict(myst=(1,'STUDIO KHÔNG CỬA SỔ?',('#d83a5a','#ee5272')),mood='n'),
