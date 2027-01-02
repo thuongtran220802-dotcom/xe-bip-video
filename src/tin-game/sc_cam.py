@@ -3,7 +3,7 @@ from gen import *
 import script
 HEAD='TIN NÓNG ROBLOX'
 S1='DevForum Roblox 9/11/2026 (chính thức)'
-SRC={k:S1 for k in ['src','name','what','date','draft','who','share','api','multi','import','noex','own','risk','limits','scoped','scoped2','appeal','chain','unknown']}
+SRC={k:S1 for k in ['src','name','what','date','draft','who','share','api','multi','import','noex','own','risk','limits','scoped','scoped2','appeal','chain','unknown','link','why','lose','important','recap','calm']}
 SRC.update({'src2':S1+'; Endgame Tools (hâm mộ, nhắc lại)','tip2':'Roblox Support (trang chính thức)','tip3':'Roblox, trang Parental Controls (chính thức)'})
 SHAKE={'hook':.1,'wrong':.2}
 SOFT=()
@@ -28,6 +28,13 @@ SC={
 'ex1':dict(bg='world',props=[('door',1150,860,.8,{'name':'GAME 1','c':'#e08a10'}),('door',1600,860,.8,{'name':'GAME 2','c':'#3a6ad8'}),pl('VÍ DỤ: 3 GAME',B_,s=46,x=1400,y=260)],mood='n'),
 'ex2':dict(bg='grad:#2f8a5a:#3aa36c',props=[('list',1350,250,1.0,{'items':[('1 danh sách',B_),('Chặn ở cả 3 game',G_)],'gap':.8}),('check',1700,700,.9)],mood='n'),
 'lock':dict(bg='ground:#ffd9a0:#ffb877',props=[('lock',1250,520,1.5,{'closed':1}),pl('KHÓA MỘT LẦN, CẢ DÃY TRỌ',B_,s=40,x=1350,y=850)],mood='smile'),
+'link':dict(bg='grad:#2a3a5a:#3a5a8a',props=[('list',1350,250,1.0,{'items':[('Danh sách của bạn',B_),('Được chia sẻ cho bạn',G_),('Danh sách công khai','#e08a10')],'gap':.6})],mood='n'),
+'why':dict(bg='dusk',props=[('arrow',1250,480,1.4,{'up':True,'c':'#ff9a2e'}),pl('MỘT LỆNH CẤM LAN RA NHIỀU GAME',R,s=40,x=1350,y=860)],mood='n'),
+'lose':dict(bg='night',props=[('door',1150,860,.8,{'name':'GAME 1','c':'#e08a10'}),('door',1600,860,.8,{'name':'GAME 2','c':'#3a6ad8'}),pl('MẤT QUYỀN VÀO NHIỀU TRÒ',R,s=40,x=1400,y=260)],mood='shock'),
+'important':dict(bg='grad:#4a3a7a:#6a4a9a',props=[('scale',1300,520,.85,{'lt':'BỊ CẤM OAN','rt':'KHÁNG CÁO','tilt':.2})],mood='n'),
+'recap':dict(bg='grad:#2f8a5a:#3aa36c',props=[('doc',1300,500,1.0,{'h':'DÀNH CHO NGƯỜI LÀM GAME','sub':'chưa ra mắt','stamp':'29/1/2027','sc':B_,'sd':1.0})],mood='n'),
+'calm':dict(bg='world',props=[('check',1300,480,1.5),pl('CHƯA CÓ HIỆU LỰC',G_,s=50,x=1300,y=800)],mood='smile'),
+'ball':dict(bg='ground:#ffd9a0:#ffb877',props=[('stars',1400,480,1.0,{'n':8}),pl('CÒN KỊP CHƠI THÊM VÁN',B_,s=46,x=1350,y=800)],mood='smile'),
 'm2':dict(myst=(2,'AI DÙNG, DÙNG THẾ NÀO?',('#2a7ad8','#3f92f0')),mood='n'),
 'who':dict(bg='grad:#4a3a7a:#6a4a9a',props=[('crowd',1150,880,.7,{'n':4,'gap':160}),pl('NGƯỜI LÀM GAME (CREATOR)',B_,s=40,x=1400,y=280)],mood='n'),
 'share':dict(bg='world',props=[('bubbles',0,0,1,{'b':[('Chia sẻ riêng',1050,330,560),('Hoặc công khai',1600,330,560)]})],mood='n'),
